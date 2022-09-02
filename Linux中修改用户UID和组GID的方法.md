@@ -3,6 +3,10 @@
 usermod -u 1000 www-data
 groupmod -g 1000 www-data
 ```
+```
+# find / -user 1005 -exec chown -h foo {} \;
+# find / -group 2000 -exec chgrp -h foo {} \;
+```
 修改用户uid和组gid的命令分别是 **usermod 和 groupmod**，
 
 思路很简单。先使用usermod修改用户的uid，然后使用groupmod修改组的gid，
