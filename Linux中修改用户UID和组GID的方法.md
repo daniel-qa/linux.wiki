@@ -4,8 +4,8 @@ usermod -u 1000 www-data
 groupmod -g 1000 www-data
 ```
 ```
-# find / -user 1005 -exec chown -h foo {} \;
-# find / -group 2000 -exec chgrp -h foo {} \;
+# find / -user 33-exec chown -h www-data {} \;
+# find / -group 33 -exec chgrp -h www-data {} \;
 ```
 修改用户uid和组gid的命令分别是 **usermod 和 groupmod**，
 
