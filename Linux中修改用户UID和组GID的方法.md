@@ -10,7 +10,7 @@ foo old UID: 1005
 foo new UID: 2005
 foo old GID: 2000
 foo new GID: 3000
-``
+```
 命令：
 
 1、修改foo用户的uid
@@ -29,4 +29,12 @@ foo new GID: 3000
 ```
 # find / -user 1005 -exec chown -h foo {} \;
 # find / -group 2000 -exec chgrp -h foo {} \;
+```
+这样用户和组的uid、gid就修改好了。可以用id命令看下是否修改的如我们所愿。
+```
+# ls -l /home/foo/
+# id -u foo
+# id -g foo
+# grep foo /etc/passwd
+# grep foo /etc/group
 ```
