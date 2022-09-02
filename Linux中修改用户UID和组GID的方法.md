@@ -1,3 +1,8 @@
+```
+usermod -u 1000 www-data
+groupmod -g 1000 www-data
+
+```
 修改用户uid和组gid的命令分别是usermod和groupmod，
 
 思路很简单。先使用usermod修改用户的uid，然后使用groupmod修改组的gid，
