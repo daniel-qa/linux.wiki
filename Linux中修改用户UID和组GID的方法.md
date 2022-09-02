@@ -1,7 +1,7 @@
+## 修改 www-data 
 ```
 usermod -u 1000 www-data
 groupmod -g 1000 www-data
-
 ```
 修改用户uid和组gid的命令分别是usermod和groupmod，
 
