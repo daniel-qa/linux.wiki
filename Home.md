@@ -13,6 +13,12 @@ EOF
 ```
 * 多行檔案
 ```
+RUN echo "#!/bin/bash" >> /start.sh && \
+    echo "service nginx start" >> /start.sh && \
+    echo "/bin/bash" >> /start.sh
+```
+
+```
 RUN echo "# Virtualenvwrapper configuration." >> /home/docker/.bashrc && \
     echo "export WORKON_HOME=\$HOME/.virtualenvs" >> /home/docker/.bashrc && \
     echo "export PROJECT_HOME=\$HOME/Devel" >> /home/docker/.bashrc && \
