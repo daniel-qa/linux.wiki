@@ -11,3 +11,10 @@ abc
 test
 EOF
 ```
+* 多行檔案
+```
+RUN echo "# Virtualenvwrapper configuration." >> /home/docker/.bashrc && \
+    echo "export WORKON_HOME=\$HOME/.virtualenvs" >> /home/docker/.bashrc && \
+    echo "export PROJECT_HOME=\$HOME/Devel" >> /home/docker/.bashrc && \
+    echo "source /usr/local/bin/virtualenvwrapper.sh" >> /home/docker/.bashrc
+```
