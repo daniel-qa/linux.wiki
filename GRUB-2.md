@@ -56,3 +56,8 @@ grub> boot
 第四行是進行開機。
 
 在某些 Linux 系統上，目前的核心與 initrd 會被符號連接到 root 檔案系統的最上層：
+```
+$ ls -l /
+vmlinuz -> boot/vmlinuz-3.13.0-29-generic
+initrd.img -> boot/initrd.img-3.13.0-29-generic
+```
