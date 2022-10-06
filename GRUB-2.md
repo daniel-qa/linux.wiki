@@ -49,3 +49,8 @@ grub> linux /boot/vmlinuz-3.13.0-29-generic root=/dev/sda1
 grub> initrd /boot/initrd.img-3.13.0-29-generic
 grub> boot
 ```
+第一行設定 root 檔案系統所在的分割區。第二行告訴 GRUB 你想要使用的核心。只要輸入 /boot/vmli 並使用 tab 鍵自動完成填滿路徑。輸入 root=/dev/sdX 來設定 root 檔案系統的位置。沒錯，這看起來有些多餘，不過如果你沒指定，你會得到核心 panic 錯誤。如何得知正確的分割區？hd0,1 = /dev/sda1、hd1,1 = /dev/sdb1、hd3,2 = /dev/sdd2。剩下的你應該能類推出來。
+
+第三行是設定 initrd 檔案，跟核心必須是同樣的版本號。
+
+第四行是進行開機。
