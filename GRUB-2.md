@@ -34,3 +34,8 @@ lib64/ media/ mnt/ opt/ proc/ root/ run/ sbin/
 srv/ sys/ tmp/ usr/ var/ vmlinuz vmlinuz.old 
 initrd.img initrd.img.old
 ```
+好哇，我們找到 root 檔案系統了。你可以省略 msdos 與 gpt 的標籤。如果你省略斜線，則會顯示分割區的資訊。**你可以用 cat 指令讀取系統上的任何檔案：**
+```
+grub> cat (hd0,1)/etc/issue
+Ubuntu 14.04 LTS \n \l
+```
