@@ -25,7 +25,7 @@ grub> ls
 ```
 這些 msdos 代表什麼？這表示這個系統有舊的 MS-DOS 分割表，而不是新的 Globally Unique Identifiers 分割表 (GPT)。
 
-如果你用的是 GPT，它會顯示 (hd0,gpt1)。現在讓我們多探查一番。使用 ls 指令來看你系統上有哪些檔案：
+如果你用的是 GPT，它會顯示 (hd0,gpt1)。現在讓我們多探查一番。**使用 ls 指令來看你系統上有哪些檔案：**
 
 ```
 grub> ls (hd0,1)/
