@@ -40,3 +40,12 @@ grub> cat (hd0,1)/etc/issue
 Ubuntu 14.04 LTS \n \l
 ```
 讀取 /etc/issue 能幫助在多重開機系統上辨識你的各個 Linux。
+
+## 從 grub> 開機
+以下是如何從 grub> 提示符上設定開機檔案並開啓系統。我們從 ls 指令執行得知 (hd0,1) 上有個 Linux 的 root 檔案系統，你可以繼續搜尋直到你確認 /boot/grub 在哪裡。接著執行以下指令，以使用你的 root 分割區、核心、initrd 映像：
+```
+grub> set root=(hd0,1)
+grub> linux /boot/vmlinuz-3.13.0-29-generic root=/dev/sda1
+grub> initrd /boot/initrd.img-3.13.0-29-generic
+grub> boot
+```
