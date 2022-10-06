@@ -61,3 +61,10 @@ $ ls -l /
 vmlinuz -> boot/vmlinuz-3.13.0-29-generic
 initrd.img -> boot/initrd.img-3.13.0-29-generic
 ```
+因此你可以在 grub> 這樣開機：
+```
+grub> set root=(hd0,1)
+grub> linux /vmlinuz root=/dev/sda1
+grub> initrd /initrd.img
+grub> boot
+```
