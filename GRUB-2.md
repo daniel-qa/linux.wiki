@@ -39,3 +39,4 @@ initrd.img initrd.img.old
 grub> cat (hd0,1)/etc/issue
 Ubuntu 14.04 LTS \n \l
 ```
+讀取 /etc/issue 能幫助在多重開機系統上辨識你的各個 Linux。
