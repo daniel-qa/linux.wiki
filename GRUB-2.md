@@ -23,8 +23,14 @@ linux (hd0,5)/vmlinuz root=/dev/sda5
 initrd (hd0,5)/initrd.img
 boot
 
-
 ```
+
+* ls (hd0)
+```
+Device hd0: No known filesystem detected - Select size 512B - Total size
+975585280kib
+```
+
 
 
 # GRUB 2
