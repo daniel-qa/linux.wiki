@@ -1,4 +1,14 @@
 https://nosleep.pixnet.net/blog/post/217901718-%E5%A6%82%E4%BD%95%E6%90%B6%E6%95%91-linux-%E4%B8%8A%E4%B8%8D%E8%83%BD%E9%96%8B%E6%A9%9F%E7%9A%84-grub-2
+https://juejin.cn/post/6844903934255955976
+
+# 操作指令
+```
+ls  => 找出磁碟
+
+ls (hd0)/   =>假設為 hd0, 查詢下面文件，看输出有没有vmlinuz或者linux，initrd.img，root这样的字样
+
+```
+
 
 # GRUB 2
 
