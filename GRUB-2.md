@@ -7,6 +7,23 @@ ls  => 找出磁碟
 
 ls (hd0)/   =>假設為 hd0, 查詢下面文件，看输出有没有vmlinuz或者linux，initrd.img，root这样的字样
 
+
+找到引导文件所在位置，比如在(hd0,5)。
+输出以下指令
+
+set root=(hd0,5)
+set prefix=(hd0,5)/boot/grub
+insmod normal
+normal
+
+复制代码这一步来设置引导文件的位置。
+4. 如果还是不行，尝试以下指令
+
+linux (hd0,5)/vmlinuz root=/dev/sda5
+initrd (hd0,5)/initrd.img
+boot
+
+
 ```
 
 
