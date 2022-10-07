@@ -28,7 +28,7 @@ boot
 * ls (hd0)
 ```
 Device hd0: No known filesystem detected - Select size 512B - Total size
-975585280kib
+975585280kiB
 ```
 ```
 1KiB = 1024Byte
