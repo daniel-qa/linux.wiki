@@ -30,8 +30,10 @@ boot
 Device hd0: No known filesystem detected - Select size 512B - Total size
 975585280kib
 ```
-
-
+```
+1KiB = 1024Byte
+1KB =1000Byte
+```
 
 # GRUB 2
 
