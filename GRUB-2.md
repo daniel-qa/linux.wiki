@@ -17,7 +17,7 @@ insmod normal
 normal
 
 复制代码这一步来设置引导文件的位置。
-4. 如果还是不行，尝试以下指令
+如果还是不行，尝试以下指令
 
 linux (hd0,5)/vmlinuz root=/dev/sda5
 initrd (hd0,5)/initrd.img
