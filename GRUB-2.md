@@ -34,6 +34,15 @@ Device hd0: No known filesystem detected - Select size 512B - Total size
 1KiB = 1024Byte
 1KB =1000Byte
 ```
+```
+ls /boot/grub/grub.cfg
+
+```
+
+
+
+
+
 
 # GRUB 2
 
