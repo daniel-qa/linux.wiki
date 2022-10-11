@@ -123,7 +123,11 @@ ls /boot/grub/grub.cfg
 所以一般boot loader都會提供不同boot device的boot loader，我們只要想辦法讓系統抓到他們就好。
 ```
 
-
+6.開機。
+應該是這樣的。如果命令在沒有任何消息/錯誤的情況下運行，則按照輸入的方式接受命令。現在是時候啟動了：
+```
+boot
+```
 
 
 # GRUB 2
