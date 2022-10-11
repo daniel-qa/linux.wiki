@@ -1,7 +1,10 @@
+
+
+# 首先從 ISO 映像啟動到 Ubuntu。
+
 https://askubuntu.com/questions/142300/how-to-fix-error-unknown-filesystem-grub-rescue
 https://ubuntuforums.org/showthread.php?t=1599293
 
-# 首先從 ISO 映像啟動到 Ubuntu。
 1. 找到 Ubuntu 分區和包含 GRUB 模塊的文件夾。
 ```
 ls- 應該返回所有已知的驅動器 (hdX) 和分區 (hdX,Y)
