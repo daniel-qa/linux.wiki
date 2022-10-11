@@ -53,7 +53,12 @@ loopback loop (hdX,Y)/<path to ISO>/<ISO-name.iso>
 ```
 loopback loop (hd1,1)/path/to/ubuntu-10.04.1-desktop-i386.iso
 ```
-
+5. 加載 Linux 內核和 initrd 映像
+```
+set root=(loop)
+linux /casper/vmlinuz boot=casper iso-scan/filename=/<ISO-name.iso> noprompt noeject
+initrd /casper/initrd.lz
+```
 
 
 
