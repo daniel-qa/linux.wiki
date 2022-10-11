@@ -49,6 +49,17 @@ insmod nftscomp   # If NTFS compression is used on the partition. Load if you ar
 ```
 loopback loop (hdX,Y)/<path to ISO>/<ISO-name.iso>
 ```
+* 例子：
+```
+loopback loop (hd1,1)/path/to/ubuntu-10.04.1-desktop-i386.iso
+```
+
+
+
+
+
+
+
 
 
 
