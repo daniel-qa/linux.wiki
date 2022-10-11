@@ -66,7 +66,11 @@ initrd /casper/initrd.lz
 linux /casper/vmlinuz boot=casper iso-scan/filename=/ubuntu-10.04.1-desktop-i386.iso
 linux /casper/vmlinuz boot=casper iso-scan/filename=/my-iso/ubuntu-10.04.1-desktop-i386.iso
 ```
-
+6.開機。
+應該是這樣的。如果命令在沒有任何消息/錯誤的情況下運行，則按照輸入的方式接受命令。現在是時候啟動了：
+```
+boot
+```
 
 
 
@@ -76,11 +80,10 @@ linux /casper/vmlinuz boot=casper iso-scan/filename=/my-iso/ubuntu-10.04.1-deskt
 
 
 ***
+
+
+## 參考
 ```
-
-4. ls (hd0)/   =>假設為 hd0, 查詢下面文件，看输出有没有vmlinuz或者linux，initrd.img，root这样的字样
-
-
 找到引导文件所在位置，比如在(hd0,5)。
 输出以下指令
 
@@ -112,7 +115,7 @@ ls /boot/grub/grub.cfg
 
 ```
 
-## Grub 2 指定光碟開機
+## boot loader V.S boot manager
 
 ```
 現在的boot loader程式通常也會是boot manager了，也就是他能管理partition來load不同的kernel，作不同的系統開機。
@@ -123,11 +126,7 @@ ls /boot/grub/grub.cfg
 所以一般boot loader都會提供不同boot device的boot loader，我們只要想辦法讓系統抓到他們就好。
 ```
 
-6.開機。
-應該是這樣的。如果命令在沒有任何消息/錯誤的情況下運行，則按照輸入的方式接受命令。現在是時候啟動了：
-```
-boot
-```
+
 
 
 # GRUB 2
