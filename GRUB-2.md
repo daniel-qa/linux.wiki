@@ -30,7 +30,15 @@ set prefix=(hdX,Y)/<path to modules>
 set prefix=(hd0,5)/boot/grub 
 set prefix=(hd1,1)/usr/lib/grub/i386-pc
 ```
-
+加載模塊：
+```
+insmod linux
+insmod loopback
+insmod iso9660
+insmod fat        # If ISO is located on fat16 or fat32 formatted partition.
+insmod ntfs       # If ISO is located on an NTFS formatted partition.
+insmod nftscomp   # If NTFS compression is used on the partition. Load if you aren't sure.
+```
 
 ***
 ```
