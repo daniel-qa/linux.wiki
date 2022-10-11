@@ -127,11 +127,7 @@ ls /boot/grub/grub.cfg
 ```
 
 
-
-
-# GRUB 2
-
-##GRUB 2 命令 Shell
+## GRUB 2 命令 Shell
 ```
 GRUB 2 命令 shell 就和舊版 GRUB 的 shell 一樣強大。你可以用它來找開機映像、核心、root 檔案系統。
 事實上，它允許你在本地機器上擁有所有檔案系統的存取權，而不需理會權限或其他保護措施。
