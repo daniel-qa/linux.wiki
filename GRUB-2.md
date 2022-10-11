@@ -5,7 +5,19 @@ https://blog.ilemonrain.com/linux/grub-memdisk-boot-iso.html
 
 # 操作指令
 ```
-ls  => 找出磁碟
+ls- 應該返回所有已知的驅動器 (hdX) 和分區 (hdX,Y)
+
+ls (hdX,Y)/- 應該顯示分區根目錄的內容。
+   如果您收到“錯誤：未知文件系統”，這不是您的 Ubuntu 分區。
+   如果這是 Ubuntu 分區，您將看到 Ubuntu 文件夾，
+   包括 lost+found/、home/、boot/ 和 vmlinuz 和 initrd.img。
+   將此地址用作下一條命令的第一部分。
+
+ls (hdX,Y)/boot/grub- 應該顯示幾十個 *.mod 文件。這是您要查找的文件夾。    # Normal location of the Grub 2 modules.
+                      如果找不到模塊，請嘗試備用位置：ls (hdX,Y)/usr/lib/grub/i386-pc
+
+
+
 
 ls (hd0)/   =>假設為 hd0, 查詢下面文件，看输出有没有vmlinuz或者linux，initrd.img，root这样的字样
 
