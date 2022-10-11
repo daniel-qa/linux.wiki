@@ -41,10 +41,22 @@ insmod nftscomp   # If NTFS compression is used on the partition. Load if you ar
 ```
 * “找不到文件”錯誤意味著前綴中的路徑不正確或特定模塊不存在。可以使用 set 命令查看前綴設置。使用正確的路徑重新運行“set prefix=”命令。
 
+3. 找到 Ubuntu ISO 文件。
+
+使用 ls 命令的組合，找到 Ubuntu ISO 映像。
+
+4. 創建環回設備。
+```
+loopback loop (hdX,Y)/<path to ISO>/<ISO-name.iso>
+```
+
+
+
+
 ***
 ```
 
-ls (hd0)/   =>假設為 hd0, 查詢下面文件，看输出有没有vmlinuz或者linux，initrd.img，root这样的字样
+4. ls (hd0)/   =>假設為 hd0, 查詢下面文件，看输出有没有vmlinuz或者linux，initrd.img，root这样的字样
 
 
 找到引导文件所在位置，比如在(hd0,5)。
