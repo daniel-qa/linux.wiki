@@ -235,7 +235,7 @@ boot
 ```
 
 
-
+## 相關指令說明
 
 * Linux insmod（英文全拼：install module）命令用于载入模块。
 
