@@ -193,3 +193,43 @@ grub> linux /vmlinuz root=/dev/sda1
 grub> initrd /initrd.img
 grub> boot
 ```
+
+## 指定光碟開機(簡易流程)
+```
+1.查詢
+ls
+(hd0) (cd0)
+
+ls(hd0)/
+
+# 查詢開機磁區檔
+ls (hd0)/boot/grub
+
+2.載入模組
+
+## 指向包含 GRUB 模塊的文件夾
+set prefix=(hd0)/boot/grub
+
+## 加載模組
+insmod linux
+insmod loopback
+insmod iso9660
+insmod fat        # If ISO is located on fat16 or fat32 formatted partition.
+insmod ntfs       # If ISO is located on an NTFS formatted partition.
+insmod nftscomp   # If NTFS compression is used on the partition. Load if you aren't sure.
+
+3.找到 Ubuntu ISO 檔
+使用 ls 指令查找
+
+4.創建環回設備 
+loopback loop (hdX,Y)/<path to ISO>/<ISO-name.iso>
+loopback loop (hd1,1)/path/to/ubuntu-10.04.1-desktop-i386.iso
+
+5.加載 Linux 內核和 initrd 映像
+set root=(loop)
+linux /casper/vmlinuz boot=casper iso-scan/filename=/<ISO-name.iso> noprompt noeject
+initrd /casper/initrd.lz
+
+6.開機
+boot
+```
