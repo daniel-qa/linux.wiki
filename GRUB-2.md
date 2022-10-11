@@ -45,6 +45,11 @@ ls /boot/grub/grub.cfg
 
 ```
 現在的boot loader程式通常也會是boot manager了，也就是他能管理partition來load不同的kernel，作不同的系統開機。
+一般還有光碟跟網路pxeboot，光碟很像一般的硬碟，標準是[El Torito](http://download.intel.com/support/motherboards/desktop/sb/specscdrom.pdf)，
+也就是在特定的LBA上去讀boot loader，pxeboot為網卡上的rom firmware裡面藏有程式，電腦硬體開機後，
+會去把週邊設備上的firmware load到記憶體中執行，然後向網路發出DHCP request，
+並獲得ip以及DHCP option中的tftpserver跟bootfile。然後再對TFTP server要求bootfile。
+所以一般boot loader都會提供不同boot device的boot loader，我們只要想辦法讓系統抓到他們就好。
 ```
 
 
