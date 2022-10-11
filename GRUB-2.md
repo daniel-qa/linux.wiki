@@ -61,7 +61,7 @@ initrd /casper/initrd.lz
 ```
 * 如果 ISO 的路徑或文件名不正確，引導將在 BusyBox 屏幕停止並產生一條消息，指出“無法打開 /dev/sr0：未找到介質”。
 * 注意：如果 ISO 文件不在 / 文件夾中，請將路徑包含在 iso-scan/filename= entry. 見第二個例子。
-例子：
+* 例子：
 ```
 linux /casper/vmlinuz boot=casper iso-scan/filename=/ubuntu-10.04.1-desktop-i386.iso
 linux /casper/vmlinuz boot=casper iso-scan/filename=/my-iso/ubuntu-10.04.1-desktop-i386.iso
