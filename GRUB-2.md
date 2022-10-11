@@ -30,7 +30,7 @@ set prefix=(hdX,Y)/<path to modules>
 set prefix=(hd0,5)/boot/grub 
 set prefix=(hd1,1)/usr/lib/grub/i386-pc
 ```
-加載模塊：
+* 加載模塊：
 ```
 insmod linux
 insmod loopback
@@ -39,6 +39,7 @@ insmod fat        # If ISO is located on fat16 or fat32 formatted partition.
 insmod ntfs       # If ISO is located on an NTFS formatted partition.
 insmod nftscomp   # If NTFS compression is used on the partition. Load if you aren't sure.
 ```
+* “找不到文件”錯誤意味著前綴中的路徑不正確或特定模塊不存在。可以使用 set 命令查看前綴設置。使用正確的路徑重新運行“set prefix=”命令。
 
 ***
 ```
