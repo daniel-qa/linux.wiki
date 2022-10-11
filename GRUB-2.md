@@ -241,4 +241,4 @@ boot
 
 Linux有许多功能是通过模块的方式，在需要时才载入kernel。如此可使kernel较为精简，进而提高效率，以及保有较大的弹性。这类可载入的模块，通常是设备驱动程序。
 
-ISO 9660，也被一些硬體和軟體供應商稱作CDFS（光碟檔案系統）或[ECMA](https://zh.wikipedia.org/wiki/Ecma%E5%9B%BD%E9%99%85)-119，是一個為[光碟](https://zh.wikipedia.org/wiki/%E5%85%89%E7%9B%98)媒介發布的[檔案系統](https://zh.wikipedia.org/wiki/%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F)
+* ISO 9660，也被一些硬體和軟體供應商稱作CDFS（光碟檔案系統）或[ECMA](https://zh.wikipedia.org/wiki/Ecma%E5%9B%BD%E9%99%85)-119，是一個為[光碟](https://zh.wikipedia.org/wiki/%E5%85%89%E7%9B%98)媒介發布的[檔案系統](https://zh.wikipedia.org/wiki/%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F)
