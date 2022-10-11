@@ -3,7 +3,10 @@ https://juejin.cn/post/6844903934255955976
 
 https://blog.ilemonrain.com/linux/grub-memdisk-boot-iso.html
 
-# 操作指令
+
+https://askubuntu.com/questions/142300/how-to-fix-error-unknown-filesystem-grub-rescue
+# 首先從 ISO 映像啟動到 Ubuntu。
+1. 找到 Ubuntu 分區和包含 GRUB 模塊的文件夾。
 ```
 ls- 應該返回所有已知的驅動器 (hdX) 和分區 (hdX,Y)
 
@@ -16,8 +19,16 @@ ls (hdX,Y)/- 應該顯示分區根目錄的內容。
 ls (hdX,Y)/boot/grub- 應該顯示幾十個 *.mod 文件。這是您要查找的文件夾。    # Normal location of the Grub 2 modules.
                       如果找不到模塊，請嘗試備用位置：ls (hdX,Y)/usr/lib/grub/i386-pc
 
+```
+2. 加載模塊。
+```
+set prefix=(hdX,Y)/<path to modules>
+```
 
 
+
+***
+```
 
 ls (hd0)/   =>假設為 hd0, 查詢下面文件，看输出有没有vmlinuz或者linux，initrd.img，root这样的字样
 
