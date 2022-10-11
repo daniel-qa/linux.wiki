@@ -41,7 +41,7 @@ ls /boot/grub/grub.cfg
 
 ```
 
-
+## Grub 2 指定光碟開機
 
 
 
