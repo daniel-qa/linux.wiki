@@ -43,6 +43,10 @@ ls /boot/grub/grub.cfg
 
 ## Grub 2 指定光碟開機
 
+```
+現在的boot loader程式通常也會是boot manager了，也就是他能管理partition來load不同的kernel，作不同的系統開機。
+```
+
 
 
 
