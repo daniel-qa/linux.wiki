@@ -24,7 +24,12 @@ ls (hdX,Y)/boot/grub- 應該顯示幾十個 *.mod 文件。這是您要查找的
 ```
 set prefix=(hdX,Y)/<path to modules>
 ```
-
+此命令必須正確指向包含 GRUB 模塊的文件夾。地址應該是上一節中顯示模塊的地址。
+例子：
+```
+set prefix=(hd0,5)/boot/grub 
+set prefix=(hd1,1)/usr/lib/grub/i386-pc
+```
 
 
 ***
