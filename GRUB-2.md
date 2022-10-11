@@ -1,6 +1,7 @@
 
 
-# 首先從 ISO 映像啟動到 Ubuntu。
+# 首先從 ISO 映像啟動到 Ubuntu。  
+First boot into Ubuntu from an ISO image.
 
 https://askubuntu.com/questions/142300/how-to-fix-error-unknown-filesystem-grub-rescue
 https://ubuntuforums.org/showthread.php?t=1599293
