@@ -1,4 +1,10 @@
-Welcome to the linux wiki!
+
+## 網路
+
+查  ip 
+
+
+## 檔案處理
 
 * Cat 新增檔案
 ```
