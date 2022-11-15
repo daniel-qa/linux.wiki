@@ -12,6 +12,12 @@ fping命令：它用於向網絡主機發送ICMP ECHO_REQUEST 數據包。
 ping命令：它用於向網絡主機發送ICMP ECHO_REQUEST 數據包。
 ```
 
+* 查路由
+```
+範例一：單純的觀察路由狀態
+route -n
+```
+
 
 ## 檔案處理
 
