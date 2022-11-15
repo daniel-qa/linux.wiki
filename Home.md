@@ -1,5 +1,5 @@
 
-## 網路
+## 網路 [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
 
 * 查  host 
 ```
