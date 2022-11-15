@@ -1,17 +1,18 @@
 
 ## 網路 [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
 
-* 查  host 
+* 偵測主機名稱與 IP 對應： host, nslookup
 ```
 可以使用以下5 個命令來完成此操作。
 
-dig命令：它是一個用於查詢DNS 名稱服務器的靈活命令行工具。
 host命令：它是用於執行DNS 查詢的簡單程序。
 nslookup命令：它用於查詢互聯網域名服務器。
-fping命令：它用於向網絡主機發送ICMP ECHO_REQUEST 數據包。
-ping命令：它用於向網絡主機發送ICMP ECHO_REQUEST 數據包。
 ```
+> ex
+```
+host http://sokrates-rc.teammodel.net/
 
+```
 * 查路由
 ```
 範例一：單純的觀察路由狀態
