@@ -5,6 +5,10 @@
 * nmap 
 ```
 nmap www.hinet.net
+
+# 詳細
+nmap -v www.hinet.net  
+
 ```
 
 * 偵測主機名稱與 IP 對應： host, nslookup
