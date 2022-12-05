@@ -2,6 +2,11 @@
 
 ## 網路 [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
 
+* nmap 
+```
+nmap www.hinet.net
+```
+
 * 偵測主機名稱與 IP 對應： host, nslookup
 ```
 可以使用以下5 個命令來完成此操作。
