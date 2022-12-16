@@ -1,4 +1,4 @@
-## [系統相關]()
+## [系統相關](https://github.com/daniel-qa/linux/wiki/%E7%B3%BB%E7%B5%B1%E7%9B%B8%E9%97%9C)
 ## [Shell Script](https://github.com/daniel-qa/linux/tree/master/shell)
 
 ## 網路 [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
