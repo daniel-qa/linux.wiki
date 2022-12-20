@@ -1,7 +1,7 @@
 ## [系統相關](https://github.com/daniel-qa/linux/wiki/%E7%B3%BB%E7%B5%B1%E7%9B%B8%E9%97%9C)
 ## [Shell Script](https://github.com/daniel-qa/linux/tree/master/shell)
 
-## 網路 [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
+## [網路](https://github.com/daniel-qa/linux/wiki/%E7%B6%B2%E8%B7%AF) [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
 
 * nmap 
 ```
