@@ -18,7 +18,10 @@ apk add openssh
 ```
 apk del openssh openntp vim
 ```
-
+## info 
+```
+apk info # 列出所有已安装的软件包
+```
 
 ***
 
