@@ -14,6 +14,11 @@ apk search openssh
 ```
 apk add openssh
 ```
+## Delete
+```
+apk del openssh openntp vim
+```
+
 
 ***
 
