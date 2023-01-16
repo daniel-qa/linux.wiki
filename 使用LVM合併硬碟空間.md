@@ -22,7 +22,7 @@ sda           8:0    0 931.5G  0 disk
 sdb           8:16   0 931.5G  0 disk
 ```
 
-* 管理硬碟
+## 管理硬碟
 
 接下來要刪除sda1分割區，並重新分割成LVM分割區。
 ```
@@ -34,7 +34,7 @@ Command (m for help): m  #指令查詢
 ```
 # fdisk -l
 ```
-## 進入磁碟分割功能
+* 進入磁碟分割功能
 * 列出所有分割形態
 ```
    l   list known partition types
