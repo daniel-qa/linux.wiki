@@ -100,4 +100,14 @@ Syncing disks.
 
 PV：物理卷，是LVM系統的最底層的，可以是整顆硬碟，也可以是分割區。
 
+```
+$pvcreate /dev/sda1 /dev/sdb1
+```
+  Physical volume "/dev/sda1" successfully created.
+  Physical volume "/dev/sdb1" successfully created.*附註:
+
+刪除LVM分割區為
+```
+pvremove /dev/sda1 /dev/sdb1
+```
 
