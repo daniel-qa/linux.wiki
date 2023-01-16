@@ -36,3 +36,12 @@ Command (m for help): m  #指令查詢
 ```
    l   list known partition types
 ```
+
+Aliases:
+   linux          - 83
+   swap           - 82
+   extended       - 05
+   uefi           - EF
+   raid           - FD
+   lvm            - 8E
+
