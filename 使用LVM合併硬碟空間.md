@@ -8,7 +8,6 @@ https://vincent-technology.blogspot.com/2018/09/linuxlvm.html
 apt install lvm2 dmsetup mdadm reiserfsprogs xfsprogs
 ```
 
-
 * 查看磁碟
 
 由下列可知，共有兩顆硬碟，分別為sda、sdb。
@@ -19,4 +18,11 @@ NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
 sda           8:0    0 931.5G  0 disk
 └─sda1        8:1    0 931.5G  0 part
 sdb           8:16   0 931.5G  0 disk
+```
+
+* 管理硬碟
+
+接下來要刪除sda1分割區，並重新分割成LVM分割區。
+```
+$fdisk /dev/sda
 ```
