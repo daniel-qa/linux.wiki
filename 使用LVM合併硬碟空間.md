@@ -46,3 +46,7 @@ Aliases:
    raid           - FD
    lvm            - 8E
 ```
+* 新建一個磁區
+```
+Command (m for help): n     <--新建一個磁區 (磁區大小：20480M)
+```
