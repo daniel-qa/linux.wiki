@@ -50,3 +50,4 @@ Aliases:
 ```
 Command (m for help): n     <--新建一個磁區 (磁區大小：20480M)
 ```
+![](https://github.com/daniel-qa/linux/blob/master/PIC/lvm-fdisk.png?raw=true)
