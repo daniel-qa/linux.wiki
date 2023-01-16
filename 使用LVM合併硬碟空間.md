@@ -9,3 +9,14 @@ apt install lvm2 dmsetup mdadm reiserfsprogs xfsprogs
 ```
 
 
+* 查看磁碟
+
+由下列可知，共有兩顆硬碟，分別為sda、sdb。
+其中sda已經被分割過了，分成sda1。
+```
+$lsblk
+NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+sda           8:0    0 931.5G  0 disk
+└─sda1        8:1    0 931.5G  0 part
+sdb           8:16   0 931.5G  0 disk
+```
