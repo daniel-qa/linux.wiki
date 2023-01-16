@@ -26,3 +26,4 @@ sdb           8:16   0 931.5G  0 disk
 ```
 $fdisk /dev/sda
 ```
+Command (m for help): m  #指令查詢
