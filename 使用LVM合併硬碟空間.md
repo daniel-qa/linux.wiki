@@ -84,4 +84,15 @@ Partition #1 contains a ntfs signature.
 
 Do you want to remove the signature? [Y]es/[N]o: Y
 
+Command (m for help): t  #顯示分割區資訊
+
+Hex code (type L to list all codes): 31  #Linux LVM
+Changed type of partition 'Linux filesystem' to 'Linux LVM'.
+
+Command (m for help): w  #寫入磁碟
+The partition table has been altered.
+Calling ioctl() to re-read partition table.
+Syncing disks.
+
+
 ```
