@@ -53,3 +53,35 @@ Aliases:
 Command (m for help): n     <--新建一個磁區 (磁區大小：20480M)
 ```
 ![](https://github.com/daniel-qa/linux/blob/master/PIC/lvm-fdisk.png?raw=true)
+
+
+
+```
+Command (m for help): p  #顯示磁碟分割區
+Disk /dev/sda: 931.5 GiB, 1000204886016 bytes, 1953525168 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: C25BB6AD-BEB0-43F5-BDA2-34B067A5BEE5
+
+Device     Start        End    Sectors   Size Type
+/dev/sda1   2048 1953523711 1953521664 931.5G Microsoft basic data
+
+Command (m for help): d  #刪除sda1分割區
+Selected partition 1
+Partition 1 has been deleted.
+
+Command (m for help): n  #新增sda1分割區
+Partition number (1-128, default 1):  #Enter
+First sector (34-1953525134, default 2048): #Enter
+Last sector, +sectors or +size{K,M,G,T,P} (2048-1953525134, default 1953525134): [分割區大小]
+#如:
+#900G
+#輸入Enter直接將最大磁碟空間作為分割區
+Created a new partition 1 of type 'Linux filesystem' and of size 931.5 GiB.
+Partition #1 contains a ntfs signature.
+
+Do you want to remove the signature? [Y]es/[N]o: Y
+
+```
