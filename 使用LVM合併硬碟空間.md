@@ -94,5 +94,9 @@ The partition table has been altered.
 Calling ioctl() to re-read partition table.
 Syncing disks.
 
-
 ```
+
+## 建立LVM 物理卷
+
+
+
