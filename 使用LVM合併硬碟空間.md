@@ -32,3 +32,7 @@ Command (m for help): m  #指令查詢
 ```
 # fdisk -l
 ```
+* 列出所有分割形態
+```
+   l   list known partition types
+```
