@@ -66,3 +66,4 @@ First Sector這也直接按 Enter
 
 最後按w儲存後離開，執行 partprobe 以重新讀取硬碟
 
+### 建立RAID區
