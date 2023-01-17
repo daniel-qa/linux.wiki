@@ -93,3 +93,14 @@ Hex 代码(输入 L 列出所有代码)：fd
 ``` 
 mdadm -D /dev/md0 
 ```
+
+
+***
+## 問題排除
+```
+mdadm: cannot open /dev/sdb: No such file or directory
+```
+
+這是什麼原因呢？因爲在虛擬機中添加完硬盤後，需要重啓才能識別這些硬盤設備。
+
+所有解決方法很簡單，重啓下服務器就行了。
