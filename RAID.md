@@ -40,6 +40,10 @@ mdadm -D /dev/md0
 ```
 cat /proc/mdstat    
 ```
+* 查看RAID0详细信息
+```
+mdadm -D /dev/md0
+```
 
 ***
 ## 問題排除
