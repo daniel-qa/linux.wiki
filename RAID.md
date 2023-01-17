@@ -90,4 +90,6 @@ Hex 代码(输入 L 列出所有代码)：fd
 -v 显示过程
 
 查看RAID设备/dev/md0详细信息
-``` mdadm -D /dev/md0 ```
+``` 
+mdadm -D /dev/md0 
+```
