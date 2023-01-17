@@ -2,6 +2,8 @@
 
 ## RAID 0
 
+https://hackmd.io/@cwhu/SkpHEAy9u
+
 ### 事前準備
 df -h
 查看硬碟的掛載情形
