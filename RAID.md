@@ -75,6 +75,9 @@ Hex 代码(输入 L 列出所有代码)：fd
 已将分区“Linux raid autodetect”的类型更改为“Linux raid autodetect”
 
 * 創建RAID 0
+
+在/dev/md0目录下将sda与sdb1两块磁盘创建为RAID级别为0，磁盘数为2的RAID0阵列
+
 ```
- mdadm -C -v /dev/md0 -l 0 -n 2 /dev/sdb1 /dev/sdc1
+ mdadm -C -v /dev/md0 -l 0 -n 2 /dev/sda1 /dev/sdb1
 ```
