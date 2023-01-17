@@ -81,3 +81,10 @@ Hex 代码(输入 L 列出所有代码)：fd
 ```
  mdadm -C -v /dev/md0 -l 0 -n 2 /dev/sda1 /dev/sdb1
 ```
+-n 指定设备数量
+
+-l 指定RAID级别
+
+-C 创建
+
+-v 显示过程
