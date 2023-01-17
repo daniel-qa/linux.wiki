@@ -48,6 +48,9 @@ mkfs.xfs /dev/md0
 blkid /dev/md0 
 ```
 
+### 格式化后挂载
+
+
 ***
 ## 問題排除
 ```
