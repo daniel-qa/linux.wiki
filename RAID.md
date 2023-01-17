@@ -8,7 +8,7 @@ https://blog.51cto.com/u_15266039/4967648
 
 ### [事前準備](https://github.com/daniel-qa/linux/wiki/RAID-0-%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
 
-### 建立RAID區
+### 建立RAID 0 
 
 * 把 type 改為 Linux Raid Autodetect
 先進入 fdisk 中，用 t 指令，把type 改為 fd (Linux raid autodetect)
