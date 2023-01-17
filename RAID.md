@@ -41,7 +41,12 @@ mdadm -D /dev/md0
 ```
 
 ### 格式化分区
-
+```
+mkfs.xfs /dev/md0 
+```
+```
+blkid /dev/md0 
+```
 
 ***
 ## 問題排除
