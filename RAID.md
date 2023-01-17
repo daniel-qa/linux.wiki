@@ -40,6 +40,9 @@ cat /proc/mdstat
 mdadm -D /dev/md0
 ```
 
+### 格式化分区
+
+
 ***
 ## 問題排除
 ```
