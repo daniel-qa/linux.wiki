@@ -4,6 +4,8 @@
 
 https://hackmd.io/@cwhu/SkpHEAy9u
 
+https://blog.51cto.com/u_15266039/4967648
+
 ### 事前準備
 df -h
 查看硬碟的掛載情形
