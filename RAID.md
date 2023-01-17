@@ -68,7 +68,13 @@ First Sector這也直接按 Enter
 
 ### 建立RAID區
 
+* 把 type 改為 Linux Raid Autodetect
 先進入 fdisk 中，用 t 指令，把type 改為 fd (Linux raid autodetect)
 
 Hex 代码(输入 L 列出所有代码)：fd
 已将分区“Linux raid autodetect”的类型更改为“Linux raid autodetect”
+
+* 創建RAID 0
+```
+ mdadm -C -v /dev/md0 -l 0 -n 2 /dev/sdb1 /dev/sdc1
+```
