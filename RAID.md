@@ -53,6 +53,10 @@ blkid /dev/md0
 ```
 mkdir /raid0
 ```
+* 将/dev/md0挂载到/raid0
+```
+mount /dev/md0 /raid0/
+```
 
 ***
 ## 問題排除
