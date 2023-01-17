@@ -98,6 +98,10 @@ Hex 代码(输入 L 列出所有代码)：fd
 mdadm -D /dev/md0 
 ```
 
+* 查看RAID 0
+```
+cat /proc/mdstat    
+```
 
 ***
 ## 問題排除
