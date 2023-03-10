@@ -1,6 +1,6 @@
 當在使用SSH連線到別台主機時，有時會出現以下錯誤。若是有此錯誤的話。可參考以下解決方式。
 錯誤訊息
-
+```
 [root@localhost ~]# ssh 192.168.2.151
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
@@ -15,8 +15,9 @@ Add correct host key in /root/.ssh/known_hosts to get rid of this message.
 Offending key in /root/.ssh/known_hosts:33
 RSA host key for 192.168.2.151 has changed and you have requested strict checking.
 Host key verification failed.
-
+```
 有幾種處理方式(選適合的)
 
-[root@localhost ~]# ssh-keygen -R 192.168.2.151
+>[root@localhost ~]# ssh-keygen -R 192.168.2.151
+
 #將此有問題的移除，下次登入就可正常。
