@@ -17,7 +17,7 @@ RSA host key for 192.168.2.151 has changed and you have requested strict checkin
 Host key verification failed.
 ```
 有幾種處理方式(選適合的)
-
->[root@localhost ~]# ssh-keygen -R 192.168.2.151
-
+```
+[root@localhost ~]# ssh-keygen -R 192.168.2.151
+```
 #將此有問題的移除，下次登入就可正常。
