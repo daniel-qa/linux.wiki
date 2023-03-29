@@ -23,4 +23,6 @@ https://linux.vbird.org/linux_server/centos4/0210port_limit.php#ports_whatis
 但設定完畢後需要重新以『 /etc/init.d/xinetd restart 』重新來啟動才行！
 ```
 
-關於更詳細的服務說明，請參考基礎篇的 [認識服務](https://linux.vbird.org/linux_server/linux_basic/0560daemons.php) 一文， 鳥哥在這裡不再贅述。好，那麼如果我想要將我系統上面的 port 25 關掉的話， 那應該如何關閉呢？最簡單的作法就是先找出那個 port 25 的啟動程式喔！
+關於更詳細的服務說明，請參考基礎篇的 [認識服務](https://linux.vbird.org/linux_server/linux_basic/0560daemons.php) 一文。
+
+好，那麼如果我想要將我系統上面的 port 25 關掉的話， 那應該如何關閉呢？最簡單的作法就是先找出那個 port 25 的啟動程式喔！
