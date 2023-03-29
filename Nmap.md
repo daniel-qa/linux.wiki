@@ -3,6 +3,8 @@
 * 查詢 domain ip 
 
 ```
+host www.google.com
+
 nslookup www.google.com
 ```
 
