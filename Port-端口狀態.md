@@ -5,7 +5,16 @@
 列出網路服務的方式簡單，如下所示：
 ```
 netstat -tunl
+[root@linux ~]# netstat -tunl
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address       Foreign Address     State
+tcp        0      0 0.0.0.0:25          0.0.0.0:*           LISTEN
+tcp        0      0 :::80               :::*                LISTEN
+tcp        0      0 :::22               :::*                LISTEN
+tcp        0      0 :::25               :::*                LISTEN
 ```
+上面說明了我的主機有啟動 port 25, 80, 22 等，而且觀察各連線介面，可發現這三個 port 都有對外提供連線的能力喔！
+
 
 1、LISTENING狀態
 ```
