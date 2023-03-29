@@ -1,3 +1,15 @@
+
+* 開放8080PORT的訪問權限輸入以下指令即可。
+```
+sudo iptables -I INPUT -p tcp --dport 8080 -j ACCEPT
+```
+* 查看端口是否開放
+```
+iptables -L -n
+```
+
+
+*** 
 https://linux.vbird.org/linux_server/centos4/0210port_limit.php#ports_whatis
 
 在此同時，我們就得再來稍微複習一下，一般傳統的服務有哪幾種類型？
