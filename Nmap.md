@@ -1,0 +1,70 @@
+### nmap 操作指令
+
+Nmap 最基本的用法就是掃描主機是否有開機，並且開啟哪些連接埠：
+```
+nmap www.hinet.net
+nmap 192.168.1.215
+```
+加上 -v 參數，會有更詳細的輸出：
+
+### 偵測作業系統版本
+如果要偵測主機的作業系統與各種服務的版本，可以加上 -A 參數：
+```
+nmap -A scanme.nmap.org
+```
+
+
+### UDP掃描(UDP　Scanning)
+
+如果一個攻擊者尋找一個流行的UDP漏洞，比如　rpcbind漏洞或cDc　Back　Orifice。為了查出哪些端口在監聽，則進行UDP 掃描，即可知哪些端口對UDP是開放的。Nmap將發送一個O字節的UDP包到每個端口。如果主機返回端口不可達，則表示端口是關閉的。但這種方法受到時 間的限制，因為大多數的UNIX主機限制ICMP錯誤速率。幸運的是，Nmap本身檢測這種速率並自身減速，也就不會產生溢出主機的情況。
+```
+#　nmap　-sU　192.168.7.7
+
+WARNING:　-sU　is　now　UDP　scan　--　for　TCP　FIN　scan　use　-sF
+Starting　nmap　V.　2.12　by　Fyodor　(fyodor@dhp.com,　www.insecure.org/nmap/)
+Interesting　ports　on　saturnlink.nac.net　(192.168.7.7):
+Port　State　Protocol　Service
+53　open　udp　domain
+111　open　udp　sunrpc
+123　open　udp　ntp
+137　open　udp　netbios-ns
+138　open　udp　netbios-dgm
+177　open　udp　xdmcp
+1024　open　udp　unknown
+
+Nmap　run　completed　--　1　IP　address　(1　host　up)　scanned　in　2　seconds
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
