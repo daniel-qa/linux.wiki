@@ -68,6 +68,9 @@ PORT     STATE    SERVICE
 filtered 的處理
 
 
+[Port 端口狀態]https://github.com/daniel-qa/linux/wiki/Port-%E7%AB%AF%E5%8F%A3%E7%8B%80%E6%85%8B
+
+
 
 
 
