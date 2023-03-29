@@ -14,8 +14,12 @@ nmap 192.168.1.215
 ```
 nmap -A scanme.nmap.org
 ```
+### 測試主機是否有防火牆
 
-
+Nmap 可以透過 TCP ACK 掃描，偵測主機是否有啟用防火牆：
+```
+nmap -sA scanme.nmap.org
+```
 ### UDP掃描(UDP　Scanning)
 
 如果一個攻擊者尋找一個流行的UDP漏洞，比如　rpcbind漏洞或cDc　Back　Orifice。為了查出哪些端口在監聽，則進行UDP 掃描，即可知哪些端口對UDP是開放的。Nmap將發送一個O字節的UDP包到每個端口。如果主機返回端口不可達，則表示端口是關閉的。但這種方法受到時 間的限制，因為大多數的UNIX主機限制ICMP錯誤速率。幸運的是，Nmap本身檢測這種速率並自身減速，也就不會產生溢出主機的情況。
