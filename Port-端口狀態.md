@@ -3,8 +3,8 @@
 * [列出在監聽的網路服務：](https://linux.vbird.org/linux_server/centos4/0210port_limit.php#ports_whatis)
 
 列出網路服務的方式簡單，如下所示：
+>　netstat -tunl
 ```
-netstat -tunl
 [root@linux ~]# netstat -tunl
 Active Internet connections (only servers)
 Proto Recv-Q Send-Q Local Address       Foreign Address     State
