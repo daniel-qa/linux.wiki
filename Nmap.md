@@ -45,7 +45,23 @@ Nmap　run　completed　--　1　IP　address　(1　host　up)　scanned　in�
 
 ```
 
-
+* Ex
+> nmap 192.168.1.217
+```
+PORT     STATE    SERVICE
+21/tcp   open     ftp
+22/tcp   open     ssh
+80/tcp   filtered http
+81/tcp   filtered hosts2-ns
+443/tcp  filtered https
+2222/tcp filtered EtherNetIP-1
+3001/tcp filtered nessus
+3306/tcp filtered mysql
+8001/tcp filtered vcom-tunnel
+8080/tcp filtered http-proxy
+8088/tcp filtered radan-http
+9003/tcp filtered unknown
+``
 
 
 
