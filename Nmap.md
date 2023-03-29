@@ -74,8 +74,12 @@ filtered 的處理
 
 [Port 端口狀態](https://github.com/daniel-qa/linux/wiki/Port-%E7%AB%AF%E5%8F%A3%E7%8B%80%E6%85%8B)
 
+"80/tcp filtered http"
+```
+這意味著防火牆已阻止對該端口的訪問。防火牆不需要在服務器上，它可以在從客戶端到服務器的網絡路徑上的任何地方。在您的 iptables 規則中，您允許傳入流量到端口 80，但不清楚是否允許服務器從端口 80 發送出站回复。
 
-
+發布“iptables -L”的指令可以看到所有的規則
+```
 
 
 
