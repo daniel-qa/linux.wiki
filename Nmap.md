@@ -38,6 +38,12 @@ Nmap　run　completed　--　1　IP　address　(1　host　up)　scanned　in�
 
 ```
 
+* 常用參數
+```
+-v  (view) 顯示掃描過程，會有很詳細的說明執行到哪個步驟
+-A  (All) 全面系統檢測、啟用腳本檢測、掃描等
+
+```
 
 
 
