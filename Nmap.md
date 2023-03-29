@@ -1,5 +1,11 @@
 * apt install nmap
 
+* 查詢 domain ip 
+
+```
+nslookup www.google.com
+```
+
 ### Nmap 操作指令
 
 Nmap 最基本的用法就是掃描主機是否有開機，並且開啟哪些連接埠：
