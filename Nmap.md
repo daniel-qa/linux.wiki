@@ -45,7 +45,8 @@ Nmap　run　completed　--　1　IP　address　(1　host　up)　scanned　in�
 
 ```
 
-* Ex
+* Ex :外部ip網頁可以開啟, 內部網頁無法開啟
+
 > nmap 192.168.1.217
 ```
 PORT     STATE    SERVICE
@@ -64,6 +65,7 @@ PORT     STATE    SERVICE
 ```
 
 
+filtered 的處理
 
 
 
