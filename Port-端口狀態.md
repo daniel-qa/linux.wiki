@@ -1,4 +1,4 @@
-### Port 端口狀態
+
 
 * [列出在監聽的網路服務：](https://linux.vbird.org/linux_server/centos4/0210port_limit.php#ports_whatis)
 
@@ -15,6 +15,8 @@ tcp        0      0 :::25               :::*                LISTEN
 ```
 上面說明了我的主機有啟動 port 25, 80, 22 等，而且觀察各連線介面，可發現這三個 port 都有對外提供連線的能力喔！
 
+
+### Port 端口狀態
 
 1、LISTENING狀態
 ```
