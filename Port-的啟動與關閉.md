@@ -26,3 +26,25 @@ https://linux.vbird.org/linux_server/centos4/0210port_limit.php#ports_whatis
 關於更詳細的服務說明，請參考基礎篇的 [認識服務](https://linux.vbird.org/linux_server/linux_basic/0560daemons.php) 一文。
 
 好，那麼如果我想要將我系統上面的 port 25 關掉的話， 那應該如何關閉呢？最簡單的作法就是先找出那個 port 25 的啟動程式喔！
+
+```
+[root@linux ~]# netstat -tnlp
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address Foreign Address State   PID/Program name
+tcp        0      0 127.0.0.1:25  0.0.0.0:*       LISTEN  2030/master
+tcp        0      0 :::22         :::*            LISTEN  1961/sshd
+# 咦！怎麼會是 master 這個玩意兒？用 which 這個指令還找不到這個 master
+# 那怎辦？沒關係，我們可以透過 locate 配合正規表示法找到這個指令的！
+
+[root@linux ~]# locate master | grep '/master$'
+/usr/libexec/postfix/master
+# 嘿嘿！那個正規表示法就可以找到上述的輸出結果，然後再由 rpm 來處理！
+
+[root@linux ~]# rpm -qf /usr/libexec/postfix/master
+postfix-2.2.2-2
+# 找到了！就是這個套件！所以將他關閉的方法可能就是：
+
+[root@linux ~]# rpm -qc postfix | grep init
+/etc/rc.d/init.d/postfix
+[root@linux ~]# /etc/init.d/postfix stop
+```
