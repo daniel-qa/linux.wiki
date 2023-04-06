@@ -35,5 +35,7 @@ ping -c 3 -I ens5 <PRIVATE_IP_ADDRESS_OF_COMPUTE_INSTANCE
 
 ping -c 3 -I ens5 192.168.1.217
 ```
+-c 只會傳送三個封包，然後 -I 參數可確保封包出現在 ens5 介面。
+
 ### IP
 * 使用 ip 公用程式來設定網路介面
