@@ -45,5 +45,8 @@ ping -c 3 -I enp0s31f6 192.168.1.217
 
 * ip link show
 ```
-show 指令是 ip link 物件的預設值，因此不需要。輸出識別三個網路裝置，即兩個乙太網路裝置 (ens3 和 ens5)。另外還有一個回送裝置 (lo)。輸出會列出與上一個練習中 nmcli device status 相同的裝置
+show 指令是 ip link 物件的預設值，因此不需要。
+輸出識別三個網路裝置，即兩個乙太網路裝置 (ens3 和 ens5)。
+另外還有一個回送裝置 (lo)。
+輸出會列出與上一個練習中 nmcli device status 相同的裝置
 ```
