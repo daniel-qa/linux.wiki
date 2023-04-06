@@ -13,7 +13,7 @@ Linux 是透過軟體配置檔及系統中的實體網路裝置來處理網路�
 
 ### nmcli
 
-使用 nmcli general 物件命令顯示整體網路狀態及執行作業。
+> 使用 nmcli general 物件命令顯示整體網路狀態及執行作業。
 
 * 輸入 nmcli d status 來驗證連線，其中 d 是裝置命令的縮寫。
 ```
