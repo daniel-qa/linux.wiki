@@ -33,7 +33,7 @@ nmcli networking on 指令讓網路連接至所有已啟用的裝置。
 ```
 ping -c 3 -I ens5 <PRIVATE_IP_ADDRESS_OF_COMPUTE_INSTANCE
 
-ping -c 3 -I ens5 <PRIVATE_IP_ADDRESS_OF_COMPUTE_INSTANCE
+ping -c 3 -I ens5 192.168.1.217
 ```
 ### IP
 * 使用 ip 公用程式來設定網路介面
