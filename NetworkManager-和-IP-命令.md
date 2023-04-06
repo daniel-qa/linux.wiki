@@ -33,7 +33,7 @@ nmcli networking on 指令讓網路連接至所有已啟用的裝置。
 ```
 ping -c 3 -I ens5 <PRIVATE_IP_ADDRESS_OF_COMPUTE_INSTANCE
 
-ping -c 3 -I ens5 192.168.1.217
+ping -c 3 -I enp0s31f6 192.168.1.217
 ```
 -c 只會傳送三個封包，然後 -I 參數可確保封包出現在 ens5 介面。
 
