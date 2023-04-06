@@ -50,3 +50,9 @@ show 指令是 ip link 物件的預設值，因此不需要。
 另外還有一個回送裝置 (lo)。
 輸出會列出與上一個練習中 nmcli device status 相同的裝置
 ```
+執行 ip addr show 指令以識別現有的網路裝置。
+
+* ip addr
+```
+show 指令也是 ip addr 的預設值。它會顯示與 ip link 相同的資訊，但包含 IP 位址
+```
