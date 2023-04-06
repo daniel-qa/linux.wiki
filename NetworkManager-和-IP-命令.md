@@ -21,5 +21,19 @@ nmcli d status
 ```
 此指令會在 connected 狀態中顯示 ens5。
 
+* 執行不含引數的 nmcli networking 命令，以顯示網路狀態。
+```
+nmcli networking
+
+nmcli networking off 指令會停用所有已啟用裝置的網路功能。
+nmcli networking on 指令讓網路連接至所有已啟用的裝置。
+```
+
+* 執行 ping -c 3 -I ens5 命令，後面接著先前使用的 IP 位址，例如 10.0.0.155
+```
+ping -c 3 -I ens5 <PRIVATE_IP_ADDRESS_OF_COMPUTE_INSTANCE
+
+ping -c 3 -I ens5 <PRIVATE_IP_ADDRESS_OF_COMPUTE_INSTANCE
+```
 ### IP
 * 使用 ip 公用程式來設定網路介面
