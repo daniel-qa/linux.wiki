@@ -5,11 +5,17 @@ https://docs.oracle.com/zh-tw/learn/ol-nmcli/index.html#introduction
 
 Linux 是透過軟體配置檔及系統中的實體網路裝置來處理網路通訊。每個實體網路裝置都有相關的配置檔案 (名稱為 ifcfg-<interface>)，位於 /etc/sysconfig/network-scripts 目錄中。
 
+
+
 **NetworkManager** 包含一個指令行公用程式 **nmcli**，可用來建立、顯示、編輯、刪除、啟用和停用網路連線，以及控制和顯示網路裝置狀態。
 
 **ip** 是顯示及操控網路裝置、網路路由以及通道的另一個公用程式。
 
+### nmcli
+* 使用 nmcli general 物件命令顯示整體網路狀態及執行作業。
+```
+```
 
-### 使用 nmcli general 物件命令顯示整體網路狀態及執行作業。
-```
-```
+
+### IP
+**使用 ip 公用程式來設定網路介面
