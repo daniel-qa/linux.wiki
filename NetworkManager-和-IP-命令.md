@@ -57,6 +57,11 @@ show 指令是 ip link 物件的預設值，因此不需要。
 show 指令也是 ip addr 的預設值。它會顯示與 ip link 相同的資訊，但包含 IP 位址
 ```
 
+* 執行 ip addr add 命令，將第二個 IP 位址新增至 ens5。
+```
+ip addr add 10.1.1.1/24 dev ens5
+```
+
 * 執行 ip addr show 指令以顯示 ens5 裝置。將裝置指定為引數時，必須使用 show 指令。
 ```
 ip addr show ens5
