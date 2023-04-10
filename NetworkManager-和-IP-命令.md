@@ -72,4 +72,7 @@ ip addr show ens5
 ```
 ip addr del 10.1.1.1/24 dev ens5
 ```
+```
+ip addr del 192.168.0.2/24 dev enp0s31f6
+```
 再次執行 ip addr show 指令來顯示 ens5 裝置。
