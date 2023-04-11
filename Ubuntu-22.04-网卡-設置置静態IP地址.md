@@ -18,6 +18,8 @@ ip add
 
 7: eno8403: 
 ```
+
+```
 设置固定IP地址
 
 1.编辑配置文件
@@ -48,7 +50,7 @@ network:
       dhcp4: true
   version: 2
   
- ``` 
   
   2.重启动服务
 sudo netplan apply
+```
