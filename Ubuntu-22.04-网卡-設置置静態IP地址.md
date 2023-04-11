@@ -61,4 +61,7 @@ sudo netplan apply
 
 ```
 route n
+
+ip route show
+
 ```
