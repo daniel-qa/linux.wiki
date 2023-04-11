@@ -90,4 +90,10 @@ ip route show
 # 或者
 # route del -host 172.21.0.64 dev eth0
 ```
+```
+#删除完后，需要重启网络
+# systemctl restart network
 
+#查看路由信息
+# route -n
+```
