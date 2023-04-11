@@ -1,0 +1,55 @@
+https://blog.51cto.com/u_64214/6108621
+
+**先查看下网卡信息**
+```
+1.查看网卡信息、
+（eno8303eno8303是我插网线的网口 每个人的不一样 看你自己的）
+ip add
+ 如下
+ 
+1: lo: 
+2: enp1s0f0: 
+3: enp1s0f1: 
+4: enp1s0f2: 
+5: enp1s0f3: 
+6: eno8303: 
+    altname enp4s0f0
+    inet 10.10.204.15/24 brd 10.10.204.255 scope global eno8303
+
+7: eno8403: 
+```
+设置固定IP地址
+
+1.编辑配置文件
+sudo vim /etc/netplan/00-installer-config.yaml
+
+如下
+# This is the network config written by 'subiquity'
+network:
+  ethernets:
+    eno8303:
+      dhcp4: false
+      addresses:
+              - 10.10.204.15/24
+      routes:
+              - to: default
+                via: 10.10.204.1
+      nameservers:
+           addresses: [202.106.0.20,114.114.114.114]
+    eno8403:
+      dhcp4: true
+    enp1s0f0:
+      dhcp4: true
+    enp1s0f1:
+      dhcp4: true
+    enp1s0f2:
+      dhcp4: true
+    enp1s0f3:
+      dhcp4: true
+  version: 2
+  
+  
+  
+  2.重启动服务
+sudo netplan apply
+```
