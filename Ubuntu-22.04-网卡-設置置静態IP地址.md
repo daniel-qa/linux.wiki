@@ -81,7 +81,7 @@ ip route show
 # ip route del default via 172.21.0.1 dev eth0
 
 # 2.删除网络路由
-# route del -net 172.2.1.0/24netmask 255.255.255.0 dev eth0
+# route del -net 172.2.1.0/24 netmask 255.255.255.0 dev eth0
 # 或者简写
 # route add -net 172.2.1.0/24  dev eth0
 
