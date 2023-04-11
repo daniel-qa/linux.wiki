@@ -54,3 +54,9 @@ network:
   2.重启动服务
 sudo netplan apply
 ```
+
+* 查詢是否有非指定的 Getway ，一般是之前 DHCP 時產生的
+```
+route n
+
+```
