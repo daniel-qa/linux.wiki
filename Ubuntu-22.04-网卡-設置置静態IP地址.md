@@ -58,7 +58,7 @@ sudo netplan apply
 
 ### 檢查網路環境
 * 查詢是否有非指定的 Getway ，一般是之前 DHCP 時產生的
+
 ```
 route n
-
 ```
