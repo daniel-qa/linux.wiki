@@ -48,8 +48,7 @@ network:
       dhcp4: true
   version: 2
   
-  
+ ``` 
   
   2.重启动服务
 sudo netplan apply
-```
