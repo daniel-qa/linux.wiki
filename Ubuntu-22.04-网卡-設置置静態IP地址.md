@@ -54,6 +54,8 @@ network:
   2.重启动服务
 sudo netplan apply
 ```
+p.s  dhcp4: false => 動態取得 IP，記得要關掉，不然會自動多抓一組新的 ip 位置
+
 ***
 
 ### 檢查網路環境
