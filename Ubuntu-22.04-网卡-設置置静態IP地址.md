@@ -76,3 +76,18 @@ ip route show
 ```
 
 * 刪除路由
+```
+ 1.删除默认路由信息
+# ip route del default via 172.21.0.1 dev eth0
+
+# 2.删除网络路由
+# route del -net 172.2.1.0/24netmask 255.255.255.0 dev eth0
+# 或者简写
+# route add -net 172.2.1.0/24  dev eth0
+
+# 3.删除主机的路由
+# route del  -host 172.2.0.64/32 dev eth0
+# 或者
+# route del -host 172.21.0.64 dev eth0
+```
+
