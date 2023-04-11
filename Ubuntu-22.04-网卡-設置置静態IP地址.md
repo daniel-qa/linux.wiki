@@ -65,5 +65,14 @@ p.s  dhcp4: false => 動態取得 IP，記得要關掉，不然會自動多抓�
 route n
 
 ip route show
-
 ```
+
+* 新增路由 [#](https://www.joshua317.com/article/236)
+```
+# 1.添加默认路由信息，其中172.21.0.1是网关地址。
+# ip route add default via 172.21.0.1  dev eth0
+# 或者
+# route add default gw 172.21.0.1
+```
+
+* 刪除路由
