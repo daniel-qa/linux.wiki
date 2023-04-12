@@ -58,6 +58,29 @@ p.s  dhcp4: false => 動態取得 IP，記得要關掉，不然會自動多抓�
 
 ***
 
+* gateway4 已經不在使用，新的設定是使用 routes ：
+
+下面是範例
+```
+# This is the network config written by 'subiquity'
+network:
+  version: 2
+  ethernets:
+    ens33:
+      dhcp4: false
+      addresses: [192.168.0.50/24]
+      routes:
+      - to: default
+        via: 192.168.0.1
+      nameservers:
+        addresses: [1.1.1.1,8.8.8.8]
+```       
+再次使用命令讓新設定的 IP 生效。
+
+$ sudo netplan apply
+執行後就完全不會跳出警告訊息了
+
+
 ### 檢查網路環境
 * 查詢是否有非指定的 Getway ，一般是之前 DHCP 時產生的
 
