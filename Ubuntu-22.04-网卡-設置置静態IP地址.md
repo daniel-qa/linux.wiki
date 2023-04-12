@@ -78,6 +78,7 @@ network:
 再次使用命令讓新設定的 IP 生效。
 
 $ sudo netplan apply
+
 執行後就完全不會跳出警告訊息了
 
 
