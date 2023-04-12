@@ -53,6 +53,12 @@ network:
   
   2.重启动服务
 sudo netplan apply
+
+* 重啟網路指令
+```
+systemctl restart [NetworkManager](https://so.csdn.net/so/search?q=NetworkManager&spm=1001.2101.3001.7020).service
+```
+
 ```
 p.s  dhcp4: false => 動態取得 IP，記得要關掉，不然會自動多抓一組新的 ip 位置
 
