@@ -9,7 +9,7 @@ https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2
 
 從上面的案例中，讀者可以知道 myvg 這個 VG 的總容量 1.1G 當中，有 500M 給 /dev/myvg/mylv 而 300M 給 /dev/myvg/mylvm2，
 
-因此剩下大約 300MB 左右，讀者可以使用**『 vgdisplay myvg 』**來查詢剩餘的容量。若需要將檔案系統放大，則需要進行：
+因此剩下大約 300MB 左右，讀者可以使用『**vgdisplay myvg** 』 來查詢剩餘的容量。若需要將檔案系統放大，則需要進行：
 
 ```
 先將 mylvm2 放大
