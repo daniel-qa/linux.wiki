@@ -3,6 +3,10 @@
 * [Linux 磁碟與檔案系統管理](https://github.com/daniel-qa/linux/wiki/Linux-%E7%A3%81%E7%A2%9F%E8%88%87%E6%AA%94%E6%A1%88%E7%B3%BB%E7%B5%B1%E7%AE%A1%E7%90%86)
 
 ### [Shell Script](https://github.com/daniel-qa/linux/tree/master/shell) [#](https://linux.vbird.org/linux_basic/centos7/0340bashshell-scripts.php#script_be)
+* 取得變數 type
+```  
+type my_var
+```  
 
 ### [網路](https://github.com/daniel-qa/linux/wiki/%E7%B6%B2%E8%B7%AF) [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
 
