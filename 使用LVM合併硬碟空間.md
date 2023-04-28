@@ -3,6 +3,13 @@ https://vincent-technology.blogspot.com/2018/09/linuxlvm.html
 
 https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2
 
+
+### LVM 實做流程
+
+
+
+
+***
 # 使用LVM合併硬碟空間
 
 * 安裝LVM套件
