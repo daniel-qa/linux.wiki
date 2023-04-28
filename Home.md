@@ -5,10 +5,7 @@
 ### [Shell Script](https://github.com/daniel-qa/linux/tree/master/shell) [#](https://linux.vbird.org/linux_basic/centos7/0340bashshell-scripts.php#script_be)
 * [Shell Script](https://github.com/daniel-qa/linux/wiki/Shell-Script) 
 * [Advanced Bash-Scripting Guide](https://tldp.org/LDP/abs/html/index.html)
-* 取得變數 type
-```  
-type my_var
-```  
+
 
 ### [網路](https://github.com/daniel-qa/linux/wiki/%E7%B6%B2%E8%B7%AF) [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
 
