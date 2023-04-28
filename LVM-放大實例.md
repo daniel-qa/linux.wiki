@@ -1,3 +1,6 @@
+* 查詢 PV
+
+```
 root@rd:/# pvdisplay
   --- Physical volume ---
   PV Name               /dev/sda3
@@ -9,4 +12,4 @@ root@rd:/# pvdisplay
   Free PE               212482
   Allocated PE          25600
   PV UUID               NSbyN7-WC5Y-EhaH-Siwm-uSjh-gV5c-bsLvki
-
+```
