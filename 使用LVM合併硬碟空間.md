@@ -18,6 +18,7 @@ https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2
 上述兩個步驟的順序不可錯亂。將 mylvm2 放大的方式為：
 
 
+
 ## LVM 基礎： PV, PE, VG, LV 的意義
 
 ![](https://linux.vbird.org/linux_basic_train/centos8/unit14/centos7_lvm.jpg)
@@ -52,6 +53,9 @@ LV 為實際被使用在檔案系統內的裝置，建置時需要考量的項�
 使用多大的容量或多少個 PE 來建置
 亦需要有 LV 的名字
 
+* 依實體層級範圍依序查詢
+```
+pvdisplay | vgdisplay | lvdisplay | df, mount
 ***
 ## 使用LVM合併硬碟空間
 
