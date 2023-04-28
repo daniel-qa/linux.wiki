@@ -3,10 +3,16 @@ https://vincent-technology.blogspot.com/2018/09/linuxlvm.html
 
 https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2
 
+## 彈性化處理 LVM 檔案系統
+
+LVM 最重要的任務就是進行裝置的容量放大與縮小，不過，前提是在該裝置下的檔案系統能夠支援放大與縮小才行。 目前在 CentOS 8 上面主要的兩款檔案系統中， ext4 可以放大與縮小，但是 xfs 檔案系統則僅能放大而已。因此使用上需要特別注意。
+
+
+
+
 ## LVM 基礎： PV, PE, VG, LV 的意義
 
 ![](https://linux.vbird.org/linux_basic_train/centos8/unit14/centos7_lvm.jpg)
-
 
 ## LVM 實做流程 [#](https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2)
 
