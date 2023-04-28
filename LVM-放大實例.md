@@ -48,7 +48,7 @@ root@rd:/#  lvscan
   ACTIVE            '/dev/ubuntu-vg/ubuntu-lv' [100.00 GiB] inherit
 
 ```
-如上所示，讀者可以發現剩餘 21 個 PE，而目前 mylvm2 擁有 304MB 的容量。因此，我們可以使用：
+如上所示，讀者可以發現剩餘 212482 個 PE，而目前 mylvm2 擁有 304MB 的容量。因此，我們可以使用：
 
 不考慮原本的，額外加上 21 個 PE 在 mylvm2 上面，或；
 原有的 304MB + 336MB 最終給予 640MB 的容量。
