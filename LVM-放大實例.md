@@ -20,3 +20,9 @@ VG Name 為 ubuntu-vg
 * 查詢 VG 
 
 再由得到的 VG name，查詢 VG
+
+```
+vgdisplay ubuntu-vg
+```
+
+
