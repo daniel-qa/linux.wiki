@@ -75,5 +75,6 @@ Filesystem at /dev/mapper/ubuntu--vg-ubuntu--lv is mounted on /; on-line resizin
 old_desc_blocks = 13, new_desc_blocks = 117
 The filesystem on /dev/mapper/ubuntu--vg-ubuntu--lv is now 243795968 (4k) blocks long.
 
+root@rd:/# df -T -h | grep ubuntu
 
 ```
