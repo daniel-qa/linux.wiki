@@ -1,4 +1,7 @@
 ### [系統相關](https://github.com/daniel-qa/linux/wiki/%E7%B3%BB%E7%B5%B1%E7%9B%B8%E9%97%9C)
+
+* [Linux 磁碟與檔案系統管理]
+
 ### [Shell Script](https://github.com/daniel-qa/linux/tree/master/shell)
 
 ### [網路](https://github.com/daniel-qa/linux/wiki/%E7%B6%B2%E8%B7%AF) [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
@@ -10,3 +13,7 @@
 ### [RAID](https://github.com/daniel-qa/linux/wiki/RAID)
 
 ### [檔案處理](https://github.com/daniel-qa/linux/wiki/%E6%AA%94%E6%A1%88%E8%99%95%E7%90%86)
+
+
+* 參考鳥哥的分類
+https://linux.vbird.org/linux_basic/centos7/0230filesystem.php
