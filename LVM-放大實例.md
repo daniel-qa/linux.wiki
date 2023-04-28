@@ -60,3 +60,6 @@ root@rd:/#  lvscan
 
 若要給予固定的容量，則使用『 lvresize -L 830.01 GiB ... 』的方式，底下為額外增加容量的範例。
 
+```
+lvresize -l +212482 /dev/ubuntu-vg/ubuntu-lv
+```
