@@ -13,3 +13,6 @@ root@rd:/# pvdisplay
   Allocated PE          25600
   PV UUID               NSbyN7-WC5Y-EhaH-Siwm-uSjh-gV5c-bsLvki
 ```
+得到 PV Name 為 /dev/sda3
+
+VG Name 為 ubuntu-vg
