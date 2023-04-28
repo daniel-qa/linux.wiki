@@ -43,6 +43,10 @@ root@rd:/# vgdisplay ubuntu-vg
   Alloc PE / Size       25600 / 100.00 GiB
   Free  PE / Size       212482 / <830.01 GiB
   VG UUID               7iWwpT-9iip-hDSY-JxJT-cqMg-AuCb-8Y0uXr
+
+root@rd:/#  lvscan
+  ACTIVE            '/dev/ubuntu-vg/ubuntu-lv' [100.00 GiB] inherit
+
 ```
 如上所示，讀者可以發現剩餘 21 個 PE，而目前 mylvm2 擁有 304MB 的容量。因此，我們可以使用：
 
