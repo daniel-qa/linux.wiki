@@ -77,5 +77,4 @@ The filesystem on /dev/mapper/ubuntu--vg-ubuntu--lv is now 243795968 (4k) blocks
 
 root@rd:/# df -T -h | grep ubuntu
 /dev/mapper/ubuntu--vg-ubuntu--lv ext4      915G   91G  787G  11% /
-
 ```
