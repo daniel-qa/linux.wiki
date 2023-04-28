@@ -69,6 +69,11 @@ lvresize -l +212482 /dev/ubuntu-vg/ubuntu-lv
 root@rd:/# df -T -h | grep ubuntu
 /dev/mapper/ubuntu--vg-ubuntu--lv ext4       98G   91G  2.8G  98% /
 
-resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv
+root@rd:/# resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv
+resize2fs 1.45.5 (07-Jan-2020)
+Filesystem at /dev/mapper/ubuntu--vg-ubuntu--lv is mounted on /; on-line resizing required
+old_desc_blocks = 13, new_desc_blocks = 117
+The filesystem on /dev/mapper/ubuntu--vg-ubuntu--lv is now 243795968 (4k) blocks long.
+
 
 ```
