@@ -63,3 +63,4 @@ root@rd:/#  lvscan
 ```
 lvresize -l +212482 /dev/ubuntu-vg/ubuntu-lv
 ```
+完成了 LV 容量的增加，再來將檔案系統放大。EXT 家族的檔案系統透過 **resize2fs** 這個指令來完成檔案系統的放大與縮小。
