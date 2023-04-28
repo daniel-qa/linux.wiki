@@ -3,6 +3,8 @@
 * [Linux 磁碟與檔案系統管理](https://github.com/daniel-qa/linux/wiki/Linux-%E7%A3%81%E7%A2%9F%E8%88%87%E6%AA%94%E6%A1%88%E7%B3%BB%E7%B5%B1%E7%AE%A1%E7%90%86)
 
 ### [Shell Script](https://github.com/daniel-qa/linux/tree/master/shell) [#](https://linux.vbird.org/linux_basic/centos7/0340bashshell-scripts.php#script_be)
+
+* [Advanced Bash-Scripting Guide](https://tldp.org/LDP/abs/html/index.html)
 * 取得變數 type
 ```  
 type my_var
