@@ -17,8 +17,15 @@ https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2
 # 搜尋(scan)
 pvscan
 ```
+* VG 階段
 
-
+VG 比較需要注意的有三個項目：
+```
+VG 內的 PE 數值需要是 2 的倍數，如果沒有設定，預設會是 4MB
+VG 需要給名字
+需要指定哪幾個 PV 加入這個 VG 中。
+根據上述的資料，使用 vgcreate --help 可以找到相對應的選項與參數，於是使用如下的指令來完成 VG 的任務：
+```
 
 
 ***
