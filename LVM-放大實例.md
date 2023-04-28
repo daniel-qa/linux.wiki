@@ -69,4 +69,6 @@ lvresize -l +212482 /dev/ubuntu-vg/ubuntu-lv
 root@rd:/# df -T -h | grep ubuntu
 /dev/mapper/ubuntu--vg-ubuntu--lv ext4       98G   91G  2.8G  98% /
 
+resize2fs //dev/mapper/ubuntu--vg-ubuntu--lv
+
 ```
