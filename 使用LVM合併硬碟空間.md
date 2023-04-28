@@ -57,7 +57,10 @@ LV 為實際被使用在檔案系統內的裝置，建置時需要考量的項�
 
 ```
 pvdisplay | vgdisplay | lvdisplay | df, mount
+```
+
 ***
+
 ## 使用LVM合併硬碟空間
 
 * 安裝LVM套件
