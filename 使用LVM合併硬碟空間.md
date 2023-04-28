@@ -13,9 +13,8 @@ https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2
 管理員若想要處理 LVM 的功能，應該從 partition --> PV --> VG --> LV --> filesystem 的角度來處理
 
 * PV 階段
-
-搜尋(scan)
 ```
+# 搜尋(scan)
 pvscan
 ```
 
