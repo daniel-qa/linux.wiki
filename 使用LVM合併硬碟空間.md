@@ -7,7 +7,15 @@ https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2
 
 **LVM 最重要的任務就是進行裝置的容量放大與縮小**，不過，前提是在該裝置下的檔案系統能夠支援放大與縮小才行。 目前在 CentOS 8 上面主要的兩款檔案系統中， ext4 可以放大與縮小，但是 xfs 檔案系統則僅能放大而已。因此使用上需要特別注意。
 
+從上面的案例中，讀者可以知道 myvg 這個 VG 的總容量 1.1G 當中，有 500M 給 /dev/myvg/mylv 而 300M 給 /dev/myvg/mylvm2，
 
+因此剩下大約 300MB 左右，讀者可以使用**『 vgdisplay myvg 』**來查詢剩餘的容量。若需要將檔案系統放大，則需要進行：
+
+```
+先將 mylvm2 放大
+再將上面的檔案系統放大
+```
+上述兩個步驟的順序不可錯亂。將 mylvm2 放大的方式為：
 
 
 ## LVM 基礎： PV, PE, VG, LV 的意義
