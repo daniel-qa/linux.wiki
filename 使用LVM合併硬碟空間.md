@@ -3,6 +3,10 @@ https://vincent-technology.blogspot.com/2018/09/linuxlvm.html
 
 https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2
 
+## LVM 基礎： PV, PE, VG, LV 的意義
+
+![](https://linux.vbird.org/linux_basic_train/centos8/unit14/centos7_lvm.jpg)
+
 
 ## LVM 實做流程 [#](https://linux.vbird.org/linux_basic_train/centos8/unit14.php#14.2)
 
