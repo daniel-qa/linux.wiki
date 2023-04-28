@@ -52,8 +52,9 @@ LV 為實際被使用在檔案系統內的裝置，建置時需要考量的項�
 使用哪一個 VG 來進行 LV 的建置
 使用多大的容量或多少個 PE 來建置
 亦需要有 LV 的名字
-
+```
 * 依實體層級範圍依序查詢
+
 ```
 pvdisplay | vgdisplay | lvdisplay | df, mount
 ***
