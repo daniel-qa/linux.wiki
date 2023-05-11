@@ -17,19 +17,19 @@ rsync --bwlimit=1000 source_directory/ destination_directory/
 要用 root ，比較不會有 Permisson Denied
 
 安裝 rsync
-***
+```
 apt-get install rsync
-***
+```
 
 EX: 228 主機
-***
+```
 rsync -ah  /opt/backup_test   test@192.168.1.228:/opt/bks/
-***
+```
 
 EX: NAS主機
-***
+```
 rsync -av  /opt/backup_test   daniel@192.168.1.2::NetBackup/IES/
-***
+```
 
 * py程式
 ```
@@ -164,7 +164,7 @@ rsync error: some files/attrs were not transferred (see previous errors) (code 2
 /etc/rsyncd.secrets 是用户名和密码。
 cat /etc/rsyncd.secrets
 tiankonguse:password
-***
+```
 
 * 設定免輸入密碼
 ```
@@ -179,6 +179,7 @@ ssh-copy-id -i  root@47.56.126.53
 ```
 
 * 計算時間的 py 
+
 ```
 import datetime,time
 import os
