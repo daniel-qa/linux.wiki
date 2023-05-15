@@ -13,7 +13,7 @@ sudo mount 192.168.0.100:/share /mnt/nas
 其中<NFS IP or hostname>是你的Web NAS的IP地址或主机名，<shared path>是NFS共享的路径。
 
 
-* 开机时自动挂载NFS共享，
+### 开机时自动挂载NFS共享，
 
 编辑/etc/fstab 
 
