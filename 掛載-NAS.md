@@ -22,7 +22,7 @@ sudo mount 192.168.0.100:/share /mnt/nas
 ```
 <NFS IP or hostname>:<shared path> /mnt/nas nfs defaults 0 0
 ```
-示例行如下所示：
+* EX
 ```
 192.168.0.100:/share /mnt/nas nfs defaults 0 0
 ```
