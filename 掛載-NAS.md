@@ -15,7 +15,7 @@ sudo mount 192.168.0.100:/share /mnt/nas
 
 ### 开机时自动挂载NFS共享
 
-编辑/etc/fstab 
+编辑 **/etc/fstab** 
 
 在/etc/fstab文件的末尾添加一行，指定要自动挂载的NFS共享。使用以下格式：
 
