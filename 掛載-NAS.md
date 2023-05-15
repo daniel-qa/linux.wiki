@@ -1,5 +1,32 @@
+* 在Ubuntu 22上使用NFS挂载Web NAS的步骤：
+
+创建一个目录，用于挂载NFS共享。在终端中运行以下命令创建一个目录（例如/mnt/nas）：
+使用以下命令将NFS共享挂载到目录中：
+
+```
+sudo mount <NFS IP or hostname>:<shared path> /mnt/nas
+
+sudo mount 192.168.0.100:/share /mnt/nas
+```
+其中<NFS IP or hostname>是你的Web NAS的IP地址或主机名，<shared path>是NFS共享的路径。
 
 
+* 开机时自动挂载NFS共享，
+
+编辑/etc/fstab 
+
+在/etc/fstab文件的末尾添加一行，指定要自动挂载的NFS共享。使用以下格式：
+
+```
+<NFS IP or hostname>:<shared path> /mnt/nas nfs defaults 0 0
+```
+示例行如下所示：
+```
+192.168.0.100:/share /mnt/nas nfs defaults 0 0
+```
+保存并关闭/etc/fstab文件。
+
+重启你的计算机。在下次启动时，Ubuntu将自动挂载NFS共享到指定的目录（例如/mnt/nas）。
 
 
 ***
