@@ -26,7 +26,7 @@ sudo mount 192.168.0.100:/share /mnt/nas
 ```
 192.168.0.100:/share /mnt/nas nfs defaults 0 0
 ```
-*
+* EX
 ```
 92.168.1.2:/volume1/IES/ies3 /mnt /mnt/nas nfs defaults 0 0
 ```
