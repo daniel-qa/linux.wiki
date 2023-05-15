@@ -26,6 +26,11 @@ sudo mount 192.168.0.100:/share /mnt/nas
 ```
 192.168.0.100:/share /mnt/nas nfs defaults 0 0
 ```
+*
+```
+92.168.1.2:/volume1/IES/ies3 /mnt /mnt/nas nfs defaults 0 0
+```
+
 保存并关闭/etc/fstab文件。
 
 重启你的计算机。在下次启动时，Ubuntu将自动挂载NFS共享到指定的目录（例如/mnt/nas）。
