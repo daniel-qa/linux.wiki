@@ -13,6 +13,8 @@
 
 ### [裝置驅動](https://github.com/daniel-qa/linux/wiki/%E8%A3%9D%E7%BD%AE%E9%A9%85%E5%8B%95)
 
+> [掛載 NAS]
+
 ### [RAID](https://github.com/daniel-qa/linux/wiki/RAID)
 
 ### [檔案處理](https://github.com/daniel-qa/linux/wiki/%E6%AA%94%E6%A1%88%E8%99%95%E7%90%86)
