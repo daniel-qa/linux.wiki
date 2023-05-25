@@ -15,6 +15,9 @@
 
 > [掛載 NAS](https://github.com/daniel-qa/linux/wiki/%E6%8E%9B%E8%BC%89-NAS)
 
+> [NFS 檔案共享]()
+
+
 ### [RAID](https://github.com/daniel-qa/linux/wiki/RAID)
 
 ## [檔案權限與目錄配置](https://github.com/daniel-qa/linux/wiki/%E6%AA%94%E6%A1%88%E6%AC%8A%E9%99%90%E8%88%87%E7%9B%AE%E9%8C%84%E9%85%8D%E7%BD%AE)
