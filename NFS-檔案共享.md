@@ -23,6 +23,11 @@ sudo apt install nfs-kernel-server
 
 您可以添加多個共享目錄的設定，每個設定佔一行。
 
+```
+/tmp         192.168.100.0/24(ro)   localhost(rw)   *.ev.ncku.edu.tw(ro,sync)
+[分享目錄]   [第一部主機(權限)]     [可用主機名]    [可用萬用字元]
+```
+
 * 3.重新載入 NFS 設定：保存 /etc/exports 檔案後，執行以下命令重新載入 NFS 設定。
 ```
 sudo exportfs -a
