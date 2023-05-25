@@ -1,3 +1,5 @@
+* [查看 mount 使用說明]()
+
 * 直接打 **mount** ，會列出系統上詳細的 mount 資訊
 
 ### 在Ubuntu 22上使用NFS挂载Web NAS的步骤：
