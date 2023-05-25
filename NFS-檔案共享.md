@@ -23,7 +23,7 @@ sudo apt install nfs-kernel-server
 
 您可以添加多個共享目錄的設定，每個設定佔一行。
 
-*3.重新載入 NFS 設定：保存 /etc/exports 檔案後，執行以下命令重新載入 NFS 設定。
+* 3.重新載入 NFS 設定：保存 /etc/exports 檔案後，執行以下命令重新載入 NFS 設定。
 ```
 sudo exportfs -a
 ```
