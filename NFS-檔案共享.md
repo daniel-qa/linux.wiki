@@ -1,5 +1,10 @@
 https://blog.xuite.net/camelchen/Linux/233311157
 
+* 查看目前的 nfs server 分享的資料夾 (要有 root 權限)
+```
+showmount -e
+```
+
 在 Ubuntu 上使用 NFS（Network File System）進行檔案共用，您需要完成以下步驟：
 
 * 1.安裝 NFS 套件：
