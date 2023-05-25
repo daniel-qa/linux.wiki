@@ -2,7 +2,7 @@ https://blog.xuite.net/camelchen/Linux/233311157
 
 在 Ubuntu 上使用 NFS（Network File System）進行檔案共用，您需要完成以下步驟：
 
-* 安裝 NFS 套件：
+* 1.安裝 NFS 套件：
 
 首先，確保您的系統上已安裝 nfs-kernel-server 套件，它是用於提供 NFS 伺服器功能的套件。
 ```
@@ -10,7 +10,7 @@ sudo apt update
 sudo apt install nfs-kernel-server
 ```
 
-* 配置共享目錄：確定您要共享的目錄已存在並具有適當的權限。編輯 /etc/exports 檔案，添加共享設定。
+* 2.配置共享目錄：確定您要共享的目錄已存在並具有適當的權限。編輯 /etc/exports 檔案，添加共享設定。
 
 > sudo nano /etc/exports
 
@@ -23,11 +23,11 @@ sudo apt install nfs-kernel-server
 
 您可以添加多個共享目錄的設定，每個設定佔一行。
 
-* 重新載入 NFS 設定：保存 /etc/exports 檔案後，執行以下命令重新載入 NFS 設定。
+*3.重新載入 NFS 設定：保存 /etc/exports 檔案後，執行以下命令重新載入 NFS 設定。
 ```
 sudo exportfs -a
 ```
-* 啟動 NFS 服務：啟動 NFS 伺服器服務。
+* 4.啟動 NFS 服務：啟動 NFS 伺服器服務。
 ```
 sudo systemctl start nfs-kernel-server
 ```
@@ -36,7 +36,7 @@ sudo systemctl start nfs-kernel-server
 ```
 sudo systemctl enable nfs-kernel-server
 ```
-
+***
 * 設定客戶端：在要存取共享目錄的客戶端上，確保安裝了 nfs-common 套件。
 ```
 sudo apt update
