@@ -22,9 +22,11 @@ sudo apt install nfs-kernel-server
 在檔案的末尾，添加共享目錄的設定。例如：
 
 ```
-/path/to/shared/directory   client_ip(rw,sync,no_subtree_check)
+/path/to/shared/directory   client_ip(rw,sync,no_subtree_check,no_root_squash)
 ```
 將 /path/to/shared/directory 替換為您要共享的目錄的實際路徑，並將 client_ip 替換為允許存取該共享目錄的客戶端 IP 位址。rw 表示以讀寫模式共享，sync 表示同步寫入，no_subtree_check 表示不檢查子目錄。
+
+no_root_squash, 代表可以改變資料夾權限
 
 您可以添加多個共享目錄的設定，每個設定佔一行。
 
