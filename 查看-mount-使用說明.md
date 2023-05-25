@@ -1,5 +1,7 @@
 查看 mount 使用說明
 
+* mount -v ，可以先查看掛載過程發生的詳細資訊
+
 * 請參考 mount.cifs(8) 手冊頁（例如 man mount.cifs）
 
 ```
