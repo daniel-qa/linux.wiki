@@ -9,3 +9,15 @@ https://blog.xuite.net/camelchen/Linux/233311157
 sudo apt update
 sudo apt install nfs-kernel-server
 ```
+
+* 配置共享目錄：確定您要共享的目錄已存在並具有適當的權限。編輯 /etc/exports 檔案，添加共享設定。
+
+> sudo nano /etc/exports
+
+在檔案的末尾，添加共享目錄的設定。例如：
+
+```
+/path/to/shared/directory   client_ip(rw,sync,no_subtree_check)
+```
+```
+```
