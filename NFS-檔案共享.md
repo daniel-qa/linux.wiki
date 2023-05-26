@@ -1,4 +1,4 @@
-* [NFS 檔案共享是否需要輸入帳密]()
+* [NFS 檔案共享是否需要輸入帳密](https://github.com/daniel-qa/linux/wiki/NFS-%E6%AA%94%E5%AF%A2%E5%85%B1%E4%BA%AB%E6%98%AF%E5%90%A6%E9%9C%80%E8%A6%81%E8%BC%B8%E5%85%A5%E5%B8%B3%E5%AF%86)
 
 https://blog.xuite.net/camelchen/Linux/233311157
 
