@@ -13,3 +13,7 @@
 * sec=ntlm：使用 NTLM（Windows 驗證）進行身份驗證。
 
 例如，以下是一個 /etc/exports 文件的範例，指定了使用本機身份驗證（sec=sys）：
+
+```
+/shared_directory client1(rw,sec=sys) client2(ro,sec=sys)
+```
