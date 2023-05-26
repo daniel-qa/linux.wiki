@@ -1,3 +1,5 @@
+* [NFS 檔寢共享是否需要輸入帳密]()
+
 https://blog.xuite.net/camelchen/Linux/233311157
 
 * 查看目前的 nfs server 分享的資料夾 (要有 root 權限)
