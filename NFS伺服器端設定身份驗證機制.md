@@ -20,11 +20,13 @@
 
 * 設定範例
 
-> nano /etc/exports
+> Server 端 : nano /etc/exports
 
 ```
 /shared_directory client1(rw,sec=sys) client2(ro,sec=sys)
 ```
+> Client 端 : mount
+
 ```
 mount -t nfs 192.168.0.19:/sharefolder  /nasmnt/shared
 ```
