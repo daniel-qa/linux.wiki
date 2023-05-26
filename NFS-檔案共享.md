@@ -1,4 +1,4 @@
-* [NFS 檔寢共享是否需要輸入帳密]()
+* [NFS 檔案共享是否需要輸入帳密]()
 
 https://blog.xuite.net/camelchen/Linux/233311157
 
