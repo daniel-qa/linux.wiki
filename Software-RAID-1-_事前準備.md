@@ -81,3 +81,4 @@ I/O size (minimum/optimal): 4096 bytes / 4096 bytes
 Disklabel type: dos
 Disk identifier: 0xf91297ee
 ```
+沒有問題之後按 n來新增分割區，按1或Enter選 1號分割區
