@@ -32,6 +32,15 @@ Command (? for help): w
 sudo mkfs.ext4 /dev/sdX1
 ```
 
+
+
+
+
+
+**用 gdisk 就好**
+
+下面 fdisk 參考用
+
 ***
 
 * 事前準備
