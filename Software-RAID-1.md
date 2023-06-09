@@ -1,52 +1,6 @@
 ### Software RAID 1
 
-* 事前準備
-
-```
-# 查看硬碟的掛載情形
-df -h
-```
-會發現linux沒有讀取到SSD，這是因為還沒掛載到系統中。
-
-可以發現有一個 sdc，所以可以猜到2個SSD分別代表 sda & sdb
-
-透過
-```
-ls /dev/[sh]d*
-```
-可以證實我們的猜測
-```
-root@ies:/home/ies# ls /dev/[sh]d*
-/dev/sda  /dev/sdb  /dev/sdc
-```
-再用 fdisk 確認一下
-```
-root@ies:/home/ies# fdisk -l /dev/sda
-Disk /dev/sda: 7.28 TiB, 8001563222016 bytes, 15628053168 sectors
-Disk model: TOSHIBA HDWT380
-Units: sectors of 1 * 512 = 512 bytes
-Sector size (logical/physical): 512 bytes / 4096 bytes
-I/O size (minimum/optimal): 4096 bytes / 4096 bytes
-```
-很好，我們確定要處理的是 sda 這顆disk了
-這邊主要是確認不是系統碟，或是有重要資料的硬碟，不然等等就要欲哭無淚了!
-
-接著開始分割，首先進入 fdisk：
-```
-fdisk /dev/sda
-```
-會看到很多可以下的指令
-
-我們這邊主要會用到
-
-d：刪除分割區
-F：列出沒被分割的區域
-n：新增一個新分割區
-p：列出現在的分割表
-w：儲存並離開
-q：離開但並不儲存
-可以看到有q這個選項，所以如果手殘的話還有得挽救哈
-
+* [Software RAID 1 _事前準備]()
 
 ***
 1.磁盘分区：
