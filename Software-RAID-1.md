@@ -21,3 +21,10 @@ sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sdX1 /dev/sdY1
 cat /proc/mdstat
 ```
 它应该显示阵列的创建过程以及同步的进度。
+
+5.创建文件系统：
+> 一旦阵列同步完成（这可能需要一些时间，具体取决于驱动器的大小），你可以在RAID阵列上创建文件系统。例如，要创建ext4文件系统，使用以下命令：
+```
+sudo mkfs.ext4 /dev/md0
+
+```
