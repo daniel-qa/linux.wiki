@@ -57,3 +57,13 @@ q：離開但並不儲存
 
 輸入 F，確認一下現在分割的情況 !
 
+```
+Command (m for help): F
+Unpartitioned space /dev/sda: 7.28 TiB, 8001562173440 bytes, 15628051120 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 4096 bytes
+
+Start         End     Sectors  Size
+ 2048 15628053167 15628051120  7.3T
+```
+
