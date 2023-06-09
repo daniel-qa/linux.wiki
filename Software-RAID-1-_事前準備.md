@@ -1,6 +1,6 @@
 Software RAID 1 _事前準備 [#](https://hackmd.io/@cwhu/SkpHEAy9u)
 
-* 關於 8T 的容量限制: 不能用 DOS format，要用 GUID Format
+* 關於 8T 的容量限制: 不能用 DOS format，要用 GUID Format ( gdisk 可處理 8T，fdisk 不能超過2T)
 
 > 超过 2 TiB 的硬盘，你需要使用 GPT 分区表格式
 
