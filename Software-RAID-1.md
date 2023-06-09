@@ -3,14 +3,17 @@
 * [Software RAID 1 _事前準備](https://github.com/daniel-qa/linux/wiki/Software-RAID-1-_%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
 
 ***
+
 1.磁盘分区：
 
 > 在安装过程中，当提示进行分区时选择"手动"分区。在要用于RAID 1的驱动器上创建两个大小相等的分区。确保将分区类型设置为"Linux RAID"（类型代码fd）。
 
 2. 安裝 mdadm
+
 ```
 sudo apt-get install mdadm
 ```
+
 3. 创建RAID阵列：
 
 > 使用mdadm命令创建RAID 1阵列。将/dev/sdX1和/dev/sdY1替换为实际的分区名称（你之前创建的）。
@@ -43,7 +46,6 @@ sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sda /dev/sdb
 如果你只需简单地将整个磁盘用于 RAID 阵列，而不需要分区管理，直接使用磁盘设备可能更为方便。
 
 选择哪种方式取决于你的需求和具体情况。
-
 
 4. 监视阵列：
 
