@@ -19,7 +19,7 @@
 
 ## [進階檔案系管理](https://github.com/daniel-qa/linux/wiki/%E9%80%B2%E9%9A%8E%E6%AA%94%E6%A1%88%E7%B3%BB%E7%AE%A1%E7%90%86) [#](https://linux.vbird.org/linux_basic_train/centos8/unit14.php)
 
-* [RAID](https://github.com/daniel-qa/linux/wiki/RAID)
+> RAID
 
 ## [檔案權限與目錄配置](https://github.com/daniel-qa/linux/wiki/%E6%AA%94%E6%A1%88%E6%AC%8A%E9%99%90%E8%88%87%E7%9B%AE%E9%8C%84%E9%85%8D%E7%BD%AE)
 
