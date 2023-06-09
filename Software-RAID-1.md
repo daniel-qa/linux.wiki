@@ -19,8 +19,11 @@ sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sdX1 /dev/sdY1
 ```
 
 >--create /dev/md0：创建一个名为 /dev/md0 的 RAID 阵列。你可以根据需要选择其他名称。
+
 >--level=1：指定 RAID 的级别为 1，即镜像级别。RAID 1 使用两个磁盘驱动器，并将数据完全复制到每个驱动器中。
+
 >--raid-devices=2：指定 RAID 中的驱动器数量为 2。在此示例中，使用两个驱动器。
+
 >/dev/sdX1 /dev/sdY1：指定用于 RAID 阵列的驱动器。将 /dev/sdX1 和 /dev/sdY1 替换为实际的驱动器设备名称。
 
 
