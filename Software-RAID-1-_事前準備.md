@@ -70,3 +70,15 @@ Start         End     Sectors  Size
 ```
 sudo partprobe
 ```
+執行fdisk /dev/sda 重新進入fdisk，按p最後一下確認目前table有沒有問題
+```
+Command (m for help): p
+Disk /dev/sda: 7.28 TiB, 8001563222016 bytes, 15628053168 sectors
+Disk model: TOSHIBA HDWT380
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 4096 bytes
+I/O size (minimum/optimal): 4096 bytes / 4096 bytes
+Disklabel type: dos
+Disk identifier: 0xf91297ee
+
+```
