@@ -6,6 +6,10 @@ The size of this disk is 7.3 TiB (8001563222016 bytes).
 DOS partition table format cannot be used on drives for volumes larger than 2199023255040 bytes for 512-byte sectors. 
 Use GUID partition table format (GPT).
 ```
+> 使用以下命令打开磁盘分区工具（例如 gdisk）：
+```
+sudo gdisk /dev/sdX
+```
 
 * 事前準備
 
