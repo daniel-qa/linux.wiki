@@ -84,3 +84,5 @@ Disk identifier: 0xf91297ee
 沒有問題之後按 n來新增分割區，按1或Enter選 1號分割區
 
 First Sector這也直接按 Enter
+
+接著輸入你想要多少容量的大小，就輸入 +size{K,M,G,T,P}，例如我要20G，就輸入+20GB
