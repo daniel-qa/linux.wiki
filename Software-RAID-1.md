@@ -19,8 +19,15 @@ ls /dev/[sh]d*
 root@ies:/home/ies# ls /dev/[sh]d*
 /dev/sda  /dev/sdb  /dev/sdc
 ```
-
-
+再用 fdisk 確認一下
+```
+root@ies:/home/ies# fdisk -l /dev/sda
+Disk /dev/sda: 7.28 TiB, 8001563222016 bytes, 15628053168 sectors
+Disk model: TOSHIBA HDWT380
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 4096 bytes
+I/O size (minimum/optimal): 4096 bytes / 4096 bytes
+```
 
 
 
