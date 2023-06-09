@@ -8,9 +8,15 @@
 ```
 sudo apt-get install mdadm
 ```
-3.创建RAID阵列：
+3. 创建RAID阵列：
 
 > 使用mdadm命令创建RAID 1阵列。将/dev/sdX1和/dev/sdY1替换为实际的分区名称（你之前创建的）。
 ```
 sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sdX1 /dev/sdY1
+```
+4. 监视阵列：
+
+> 可以使用以下命令监视阵列的状态：
+```
+cat /proc/mdstat
 ```
