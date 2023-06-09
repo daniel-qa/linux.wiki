@@ -1,5 +1,3 @@
-# RAID
-
 ## RAID 0
 
 https://hackmd.io/@cwhu/SkpHEAy9u
