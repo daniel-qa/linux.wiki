@@ -66,7 +66,7 @@ Sector size (logical/physical): 512 bytes / 4096 bytes
 Start         End     Sectors  Size
  2048 15628053167 15628051120  7.3T
 ```
-很好，都刪掉舊的了，按w儲存並離開，並執行 partprobe 以重新讀取硬碟
+很好，都刪掉舊的了，按w儲存並離開，並執行 **partprobe** 以重新讀取硬碟
 ```
 sudo partprobe
 ```
