@@ -10,6 +10,21 @@ Use GUID partition table format (GPT).
 ```
 sudo gdisk /dev/sdX
 ```
+创建新分区：在 gdisk 提示符下，使用 n 命令创建新分区：
+```
+Command (? for help): n
+```
+
+设置分区号码：选择分区号码，默认为 1。按 Enter 键继续。
+
+设置分区类型代码：选择适当的分区类型代码。如果你想将整个硬盘用作单个分区，可以使用代码 8300，表示 Linux 文件系统。按 Enter 键继续。
+
+保存并退出：使用 w 命令保存并退出 gdisk：
+```
+Command (? for help): w
+```
+
+***
 
 * 事前準備
 
