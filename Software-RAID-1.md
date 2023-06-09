@@ -26,6 +26,11 @@ sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sdX1 /dev/sdY1
 
 >/dev/sdX1 /dev/sdY1：指定用于 RAID 阵列的驱动器。将 /dev/sdX1 和 /dev/sdY1 替换为实际的驱动器设备名称。
 
+* EX
+```
+sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sda1 /dev/sdb1
+```
+
 
 4. 监视阵列：
 
