@@ -1,4 +1,4 @@
-Software RAID 1 _事前準備
+Software RAID 1 _事前準備 [#](https://hackmd.io/@cwhu/SkpHEAy9u)
 
 
 * 事前準備
