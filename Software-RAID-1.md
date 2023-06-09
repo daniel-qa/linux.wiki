@@ -20,3 +20,4 @@ sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sdX1 /dev/sdY1
 ```
 cat /proc/mdstat
 ```
+它应该显示阵列的创建过程以及同步的进度。
