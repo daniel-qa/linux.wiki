@@ -8,13 +8,13 @@
 
 > 在安装过程中，当提示进行分区时选择"手动"分区。在要用于RAID 1的驱动器上创建两个大小相等的分区。确保将分区类型设置为"Linux RAID"（类型代码fd）。
 
-2. 安裝 mdadm
+2.安裝 mdadm
 
 ```
 sudo apt-get install mdadm
 ```
 
-3. 创建RAID阵列：
+3.创建RAID阵列：
 
 > 使用mdadm命令创建RAID 1阵列。将/dev/sdX1和/dev/sdY1替换为实际的分区名称（你之前创建的）。
 ```
@@ -47,7 +47,7 @@ sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sda /dev/sdb
 
 选择哪种方式取决于你的需求和具体情况。
 
-4. 监视阵列：
+4.监视阵列：
 
 > 可以使用以下命令监视阵列的状态：
 ```
@@ -64,7 +64,7 @@ cat /proc/mdstat
 sudo mkfs.ext4 /dev/md0
 ```
 
-6. 挂载RAID阵列：
+6.挂载RAID阵列：
 > 为RAID阵列创建一个挂载点，并使用以下命令将其挂载：
 ```
 sudo mkdir /mnt/raid
