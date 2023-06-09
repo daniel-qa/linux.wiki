@@ -34,3 +34,12 @@ sudo mkfs.ext4 /dev/md0
 sudo mkdir /mnt/raid
 sudo mount /dev/md0 /mnt/raid
 ```
+7.配置阵列在启动时挂载：
+> 为确保RAID阵列在系统启动时自动挂载，你需要编辑/etc/fstab文件并添加一个相应的条目。打开终端，运行以下命令以编辑该文件：
+
+* sudo nano /etc/fstab
+```
+/dev/md0   /mnt/raid   ext4   defaults   0   0
+```
+
+
