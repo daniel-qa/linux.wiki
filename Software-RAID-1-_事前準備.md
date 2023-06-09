@@ -1,0 +1,1 @@
+Software RAID 1 _事前準備
