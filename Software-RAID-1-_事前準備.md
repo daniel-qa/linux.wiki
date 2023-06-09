@@ -27,6 +27,11 @@ Command (? for help): n
 Command (? for help): w
 ```
 
+格式化分区：分区创建完成后，你需要使用适当的文件系统对其进行格式化。例如，要使用 ext4 文件系统，可以运行以下命令：
+```
+sudo mkfs.ext4 /dev/sdX1
+```
+
 ***
 
 * 事前準備
