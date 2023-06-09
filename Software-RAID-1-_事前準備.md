@@ -37,7 +37,7 @@ Use GUID partition table format (GPT).
 
 
 
-**用 gdisk 就好**
+** 一般用 gdisk 就好**
 
 下面 fdisk 參考用
 
