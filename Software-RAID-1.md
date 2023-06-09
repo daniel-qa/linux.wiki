@@ -26,5 +26,11 @@ cat /proc/mdstat
 > 一旦阵列同步完成（这可能需要一些时间，具体取决于驱动器的大小），你可以在RAID阵列上创建文件系统。例如，要创建ext4文件系统，使用以下命令：
 ```
 sudo mkfs.ext4 /dev/md0
+```
 
+6. 挂载RAID阵列：
+> 为RAID阵列创建一个挂载点，并使用以下命令将其挂载：
+```
+sudo mkdir /mnt/raid
+sudo mount /dev/md0 /mnt/raid
 ```
