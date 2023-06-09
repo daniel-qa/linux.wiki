@@ -1,5 +1,7 @@
 Software RAID 1 _事前準備 [#](https://hackmd.io/@cwhu/SkpHEAy9u)
 
+* 格式化整顆硬碟，為一個磁碟分區
+
 > 使用以下命令打开磁盘分区工具（例如 gdisk）：
 ```
 sudo gdisk /dev/sdX
