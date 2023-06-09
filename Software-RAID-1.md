@@ -28,8 +28,13 @@ Units: sectors of 1 * 512 = 512 bytes
 Sector size (logical/physical): 512 bytes / 4096 bytes
 I/O size (minimum/optimal): 4096 bytes / 4096 bytes
 ```
+很好，我們確定要處理的是 sda 這顆disk了
+這邊主要是確認不是系統碟，或是有重要資料的硬碟，不然等等就要欲哭無淚了!
 
-
+接著開始分割，首先進入 fdisk：
+```
+fdisk /dev/sda
+```
 
 
 ***
