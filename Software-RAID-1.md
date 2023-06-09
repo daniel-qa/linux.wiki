@@ -1,6 +1,6 @@
 ### Software RAID 1
 
-* [Software RAID 1 _事前準備]()
+* [Software RAID 1 _事前準備](https://github.com/daniel-qa/linux/wiki/Software-RAID-1-_%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
 
 ***
 1.磁盘分区：
