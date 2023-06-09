@@ -32,6 +32,18 @@ sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sda1 /dev/sdb1
 sudo mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sda /dev/sdb
 ```
 
+这两个命令的主要差异在于指定磁盘设备的方式。
+
+/dev/sda 和 /dev/sdb。这意味着在创建 RAID 1 阵列时，整个磁盘将被用于阵列，并且不需要事先创建分区。
+这种方式适用于那些不需要对磁盘进行分区的特定情况。
+
+总的来说，使用分区设备创建 RAID 阵列可以提供更好的灵活性和管理选项。
+然而
+
+如果你只需简单地将整个磁盘用于 RAID 阵列，而不需要分区管理，直接使用磁盘设备可能更为方便。
+
+选择哪种方式取决于你的需求和具体情况。
+
 
 4. 监视阵列：
 
