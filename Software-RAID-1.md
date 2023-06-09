@@ -15,6 +15,11 @@ df -h
 ls /dev/[sh]d*
 ```
 可以證實我們的猜測
+```
+root@ies:/home/ies# ls /dev/[sh]d*
+/dev/sda  /dev/sdb  /dev/sdc
+```
+
 
 
 
