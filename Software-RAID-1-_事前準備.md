@@ -30,9 +30,9 @@ I/O size (minimum/optimal): 4096 bytes / 4096 bytes
 ```
 很好，我們確定要處理的是 sda 這顆disk了
 這邊主要是確認不是系統碟，或是有重要資料的硬碟，不然等等就要欲哭無淚了!
-```
 
-> 因超過 8T  故下面使用 gdisk
+
+==> 因超過 8T  故下面使用 gdisk
 
 
 * 格式化整顆硬碟(Disk)，為一個磁碟分區(partition)
@@ -72,73 +72,6 @@ DOS partition table format cannot be used on drives for volumes larger than 2199
 Use GUID partition table format (GPT).
 
 ```
-
-
-
-
-
-
-
-接著開始分割，首先進入 fdisk：
-```
-fdisk /dev/sda
-```
-會看到很多可以下的指令
-
-我們這邊主要會用到
-```
-d：刪除分割區
-F：列出沒被分割的區域
-n：新增一個新分割區
-p：列出現在的分割表
-w：儲存並離開
-q：離開但並不儲存
-```
-可以看到有q這個選項，所以如果手殘的話還有得挽救哈
-
-首先我們要**刪掉舊的分割區，並新增一個分割區**，步驟如下
-
-按 d 以刪掉分割區，輸入1，刪掉1號分割區
-
-再按 d 以刪掉分割區，輸入2，刪掉2號分割區
-
-輸入 F，確認一下現在分割的情況 !
-
-```
-Command (m for help): F
-Unpartitioned space /dev/sda: 7.28 TiB, 8001562173440 bytes, 15628051120 sectors
-Units: sectors of 1 * 512 = 512 bytes
-Sector size (logical/physical): 512 bytes / 4096 bytes
-
-Start         End     Sectors  Size
- 2048 15628053167 15628051120  7.3T
-```
-很好，都刪掉舊的了，按w儲存並離開，並執行 **partprobe** 以重新讀取硬碟
-```
-sudo partprobe
-```
-執行fdisk /dev/sda 重新進入fdisk，按p最後一下確認目前table有沒有問題
-```
-Command (m for help): p
-Disk /dev/sda: 7.28 TiB, 8001563222016 bytes, 15628053168 sectors
-Disk model: TOSHIBA HDWT380
-Units: sectors of 1 * 512 = 512 bytes
-Sector size (logical/physical): 512 bytes / 4096 bytes
-I/O size (minimum/optimal): 4096 bytes / 4096 bytes
-Disklabel type: dos
-Disk identifier: 0xf91297ee
-```
-沒有問題之後按 n來新增分割區，按1或Enter選 1號分割區
-
-First Sector這也直接按 Enter
-
-接著輸入你想要多少容量的大小，就輸入 +size{K,M,G,T,P}，例如我要20G，就輸入+20GB
-
-看你要建立多少個分割區就重複以上步驟6~8幾次!
-
-最後按w儲存後離開，執行 partprobe 以重新讀取硬碟
-
-以上，分割區的部分大功告成~~
 
 ***
 
