@@ -1,5 +1,7 @@
 Software RAID 1 _事前準備 [#](https://hackmd.io/@cwhu/SkpHEAy9u)
 
+## 建立硬碟分區 ( Disk partition)
+
 * 格式化整顆硬碟(Disk)，為一個磁碟分區(partition)
 
 > 使用以下命令打开磁盘分区工具（例如 gdisk）：
@@ -131,6 +133,18 @@ First Sector這也直接按 Enter
 
 接著輸入你想要多少容量的大小，就輸入 +size{K,M,G,T,P}，例如我要20G，就輸入+20GB
 
+看你要建立多少個分割區就重複以上步驟6~8幾次!
+
+最後按w儲存後離開，執行 partprobe 以重新讀取硬碟
+
+以上，分割區的部分大功告成~~
+
+***
+
+
+## 建立RAID區
+
+看到磁碟狀態 & 重建狀況 & 重建預估時間 等等的資訊
 
 看一下進度跟RAID詳細內容，完成後便會長這樣
 
