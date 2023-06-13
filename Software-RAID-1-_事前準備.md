@@ -130,3 +130,16 @@ Disk identifier: 0xf91297ee
 First Sector這也直接按 Enter
 
 接著輸入你想要多少容量的大小，就輸入 +size{K,M,G,T,P}，例如我要20G，就輸入+20GB
+
+
+看一下進度跟RAID詳細內容，完成後便會長這樣
+
+```
+root@ies:/home/ies# cat /proc/mdstat
+Personalities : [linear] [multipath] [raid0] [raid1] [raid6] [raid5] [raid4] [raid10]
+md0 : active raid1 sdb[1] sda[0]
+      7813894464 blocks super 1.2 [2/2] [UU]
+      bitmap: 0/59 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+```
