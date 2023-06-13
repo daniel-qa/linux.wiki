@@ -27,16 +27,16 @@ Command (? for help): w
 sudo mkfs.ext4 /dev/sdX1
 ```
 
-***
+```
 
 * 關於 8T 的容量限制: 不能用 DOS format，要用 GUID Format ( gdisk 可處理 8T，fdisk 不能超過2T)
 
-> 超过 2 TiB 的硬盘，你需要使用 GPT 分区表格式
+ 超过 2 TiB 的硬盘，你需要使用 GPT 分区表格式
 
-```
 The size of this disk is 7.3 TiB (8001563222016 bytes). 
 DOS partition table format cannot be used on drives for volumes larger than 2199023255040 bytes for 512-byte sectors. 
 Use GUID partition table format (GPT).
+
 ```
 
 
