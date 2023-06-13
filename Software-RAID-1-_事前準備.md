@@ -2,6 +2,39 @@ Software RAID 1 _事前準備 [#](https://hackmd.io/@cwhu/SkpHEAy9u)
 
 ## 建立硬碟分區 ( Disk partition)
 
+* 查看目前硬碟的掛載情況
+```
+df -h
+```
+會發現linux沒有讀取到SSD，這是因為還沒掛載到系統中。
+
+可以發現有一個 sdc，所以可以猜到2個SSD分別代表 sda & sdb
+
+透過
+```
+ls /dev/[sh]d*
+```
+可以證實我們的猜測
+```
+root@ies:/home/ies# ls /dev/[sh]d*
+/dev/sda  /dev/sdb  /dev/sdc
+```
+再用 fdisk 確認一下
+```
+root@ies:/home/ies# fdisk -l /dev/sda
+Disk /dev/sda: 7.28 TiB, 8001563222016 bytes, 15628053168 sectors
+Disk model: TOSHIBA HDWT380
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 4096 bytes
+I/O size (minimum/optimal): 4096 bytes / 4096 bytes
+```
+很好，我們確定要處理的是 sda 這顆disk了
+這邊主要是確認不是系統碟，或是有重要資料的硬碟，不然等等就要欲哭無淚了!
+```
+
+> 因超過 8T  故下面使用 gdisk
+
+
 * 格式化整顆硬碟(Disk)，為一個磁碟分區(partition)
 
 > 使用以下命令打开磁盘分区工具（例如 **gdisk**）：
@@ -42,42 +75,9 @@ Use GUID partition table format (GPT).
 
 
 
-**一般用 gdisk 就好**
 
-下面 fdisk 參考用
 
-***
 
-* 事前準備
-
-```
-# 查看硬碟的掛載情形
-df -h
-```
-會發現linux沒有讀取到SSD，這是因為還沒掛載到系統中。
-
-可以發現有一個 sdc，所以可以猜到2個SSD分別代表 sda & sdb
-
-透過
-```
-ls /dev/[sh]d*
-```
-可以證實我們的猜測
-```
-root@ies:/home/ies# ls /dev/[sh]d*
-/dev/sda  /dev/sdb  /dev/sdc
-```
-再用 fdisk 確認一下
-```
-root@ies:/home/ies# fdisk -l /dev/sda
-Disk /dev/sda: 7.28 TiB, 8001563222016 bytes, 15628053168 sectors
-Disk model: TOSHIBA HDWT380
-Units: sectors of 1 * 512 = 512 bytes
-Sector size (logical/physical): 512 bytes / 4096 bytes
-I/O size (minimum/optimal): 4096 bytes / 4096 bytes
-```
-很好，我們確定要處理的是 sda 這顆disk了
-這邊主要是確認不是系統碟，或是有重要資料的硬碟，不然等等就要欲哭無淚了!
 
 接著開始分割，首先進入 fdisk：
 ```
