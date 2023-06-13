@@ -78,16 +78,33 @@ Use GUID partition table format (GPT).
 
 ## 建立RAID區
 
-看到磁碟狀態 & 重建狀況 & 重建預估時間 等等的資訊
+* 先安裝 mdadm
+```
+sudo apt-get install mdadm
+```
+
+接著短短2行就建立了RAID陣列
+```
+mdadm --create --auto=yes /dev/md0 --level=1 \
+--raid-device=2 --spare-devices=1 /dev/sda{1,2,3}
+
+```
+什麼！你說太快了？好吧，以下來說明一下參數
+
+```
+/dev/md0             # 建立的raid名稱
+--level=1            # RAID1
+--raid-device=2      # 2個分割區
+--spare-devices=1    # 1個備援
+/dev/sda{1,2,3}      # 分別是sda1, sda2, sda3 這3個分割區
+```
+
+就按照你的需求輸入你自己需要的參數吧
+稍等一下等他跑完，可以輸入
+
+```
+mdadm --detail /dev/md0
+cat /proc/mdstat
+```
 
 看一下進度跟RAID詳細內容，完成後便會長這樣
-
-```
-root@ies:/home/ies# cat /proc/mdstat
-Personalities : [linear] [multipath] [raid0] [raid1] [raid6] [raid5] [raid4] [raid10]
-md0 : active raid1 sdb[1] sda[0]
-      7813894464 blocks super 1.2 [2/2] [UU]
-      bitmap: 0/59 pages [0KB], 65536KB chunk
-
-unused devices: <none>
-```
