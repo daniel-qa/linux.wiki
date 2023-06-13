@@ -171,3 +171,13 @@ sudo mkfs.ext4 /dev/md0
 sudo mkdir /mnt/raid
 sudo mount /dev/md0 /mnt/raid
 ```
+
+
+* 開機自動掛載
+```
+sudo nano /etc/fstab
+```
+在/etc/fstab文件的末尾添加一行，指定要挂载的设备和挂载点：
+```
+/dev/md0   /mnt/raid   ext4   defaults   0   0
+```
