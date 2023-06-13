@@ -152,3 +152,22 @@ Consistency Policy : bitmap
 詳細步驟可以看 [這邊](https://hackmd.io/@cwhu/S1OgwzAt_)
 
 因此我會格式化成 NTFS 格式，依序輸入以下指令
+
+```
+mkfs -t ntfs /dev/md0
+# 這裡要稍等一下...
+mkdir /mnt/raid
+mount /dev/md0 /mnt/raid
+```
+
+如果不要 NTFS，也可改用 EXT4
+
+```
+sudo mkfs.ext4 /dev/md0
+```
+
+挂载文件系统：创建一个目录作为挂载点，并将ext4文件系统挂载到该目录：
+```
+sudo mkdir /mnt/raid
+sudo mount /dev/md0 /mnt/raid
+```
