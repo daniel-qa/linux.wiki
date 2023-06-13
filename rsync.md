@@ -4,7 +4,7 @@
 rsync 提供了 --bwlimit 參數，用於限制傳輸速率。你可以使用該參數來指定頻寬的上限，以每秒傳輸的位元組數（Bytes per Second）為單位。以下是設定頻寬傳輸速率的示例命令：
 
 ```
-rsync --bwlimit=1000 source_directory/ destination_directory/
+rsync -avh --bwlimit=1000 source_directory/ destination_directory/
 ```
 在上面的命令中，--bwlimit=1000 將限制 rsync 的傳輸速率為每秒 1000 個位元組。你可以根據需要調整這個值。
 
