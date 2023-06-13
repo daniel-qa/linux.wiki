@@ -141,3 +141,14 @@ Consistency Policy : bitmap
        1       8       16        1      active sync   /dev/sdb
 ```
 以上，就完成了RAID的建置 ~
+
+
+### 格式化與掛載
+
+建置完RAID之後，還需格式化並掛載才能使用
+
+因為我這邊是預計透過SAMBA，使win10可以存取這個磁碟陣列
+
+詳細步驟可以看 [這邊](https://hackmd.io/@cwhu/S1OgwzAt_)
+
+因此我會格式化成 NTFS 格式，依序輸入以下指令
