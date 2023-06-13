@@ -140,3 +140,4 @@ Consistency Policy : bitmap
        0       8        0        0      active sync   /dev/sda
        1       8       16        1      active sync   /dev/sdb
 ```
+以上，就完成了RAID的建置 ~
