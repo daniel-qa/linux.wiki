@@ -1,6 +1,8 @@
 
 * bwlimit 
 
+單位: KBPS
+
 rsync 將 I/O 限制為 1000 KBytes, 語法是這樣:
 
 ```
