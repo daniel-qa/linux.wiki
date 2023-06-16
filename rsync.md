@@ -2,12 +2,21 @@
 * bwlimit 
 [#](https://download.samba.org/pub/rsync/rsync.1)
 
-大小是: KB (K Byte)
-單位: KBPS
+預設為 KB/s  
 
-Kbps的b是bit，KB的B是byte
+Kilobytes Per Second 的縮寫是 KB/s。
 
-1byte=8bit
+它表示每秒傳輸的千位元組數量。
+
+其中，「千」（Kilo）指的是1000，即1千位元組等於1000位元組。
+
+KB/s 通常用於衡量數據傳輸速率，例如網路下載速度或檔案傳輸速率。
+
+
+1 KB/s 等於每秒傳輸 1000 個位元組（Bytes）。這是因為在計算儲存容量和數據傳輸速率時，常使用以1000為基數的十進制。
+
+然而，在一些特定的計算情境中，也可能使用以1024為基數的二進制，例如在計算儲存容量時使用「KiB」（Kibibyte）和「MiB」（Mebibyte）等單位。
+
 
 rsync 將 I/O 限制為 1000 KBytes, 語法是這樣:
 
