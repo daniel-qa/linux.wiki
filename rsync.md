@@ -29,6 +29,7 @@ bwlimit 以 k(Kbyte/s) 為單位, 所以 3000 = 3M.
 
 1000 KB/s 約等於 8.192 Mbps。
 
+6000 KB/s 約等於 49.152 Mbps。(約 50 Mbps)
 ***
 
 * rsync 備分
