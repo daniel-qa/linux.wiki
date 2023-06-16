@@ -27,6 +27,8 @@ $ rsync --bwlimit=1000 -avP --delete /home/phpini /backup/
 bwlimit 以 k(Kbyte/s) 為單位, 所以 3000 = 3M.
 
 
+1000 KB/s 約等於 8.192 Mbps。
+
 ***
 
 * rsync 備分
