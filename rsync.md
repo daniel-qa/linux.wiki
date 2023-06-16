@@ -8,8 +8,20 @@ rsync -avh --bwlimit=1000 source_directory/ destination_directory/
 ```
 在上面的命令中，--bwlimit=1000 將限制 rsync 的傳輸速率為每秒 1000 個位元組。你可以根據需要調整這個值。
 
-透過設定適當的傳輸速率，你可以限制 rsync 對 NAS 的 I/O 需求，以防止其超過 NAS 的處理能力。這對於在高負載情況下進行大量資料傳輸非常有用。
 
+**--bwlimit** 參數使用的是**位元組（Bytes）**的單位。
+
+ 在rsync中，可以使用以下後綴來指定不同的位元組單位：
+
+ K：千位元組（Kilobytes）
+ 
+ M：兆位元組（Megabytes）
+ 
+ G：吉位元組（Gigabytes）
+
+```
+rsync -avh --bwlimit=1M
+```
 ***
 
 * rsync 備分
