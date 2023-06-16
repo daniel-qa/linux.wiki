@@ -11,18 +11,6 @@ bwlimit 以 k(Kbyte/s) 為單位, 所以 3000 = 3M.
 
 單位是 KBPS
 
-
- 在rsync中，可以使用以下後綴來指定不同的位元組單位：
-
- K：千位元組（Kilobytes）
- 
- M：兆位元組（Megabytes）
- 
- G：吉位元組（Gigabytes）
-
-```
-rsync -avh --bwlimit=1M
-```
 ***
 
 * rsync 備分
