@@ -2,6 +2,7 @@
 * bwlimit 
 [#](https://download.samba.org/pub/rsync/rsync.1)
 
+大小是: KB (K Byte)
 單位: KBPS
 
 Kbps的b是bit，KB的B是byte
