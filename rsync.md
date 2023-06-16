@@ -4,7 +4,7 @@
 
 預設為 KB/s  
 
-Kilobytes Per Second 的縮寫是 KB/s。
+**Kilobytes Per Second** 的縮寫是 KB/s。
 
 它表示每秒傳輸的千位元組數量。
 
