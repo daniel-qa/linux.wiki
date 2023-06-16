@@ -8,8 +8,8 @@ rsync -avh --bwlimit=1000 source_directory/ destination_directory/
 ```
 在上面的命令中，--bwlimit=1000 將限制 rsync 的傳輸速率為每秒 1000 個位元組。你可以根據需要調整這個值。
 
+bwlimit 以 k(Kbyte/s) 為單位, 所以 3000 = 3M.
 
-**--bwlimit** 參數使用的是**位元組（Bytes**）的單位。
 
  在rsync中，可以使用以下後綴來指定不同的位元組單位：
 
