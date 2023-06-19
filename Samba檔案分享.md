@@ -16,7 +16,6 @@
 # smbpasswd -a smbuser
 ```
 
-
 ### Samba檔案分享
 (事實上就是 CIFS )
 
