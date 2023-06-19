@@ -106,5 +106,4 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameter
 → 點兩下 AllowInsecureGuestAuth 數值資料填入 1 → 確定
 
 重啟即完成。
-
 ```
