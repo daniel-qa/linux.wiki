@@ -92,3 +92,17 @@ service smbd restart
 以IP 位址是 192.168.1.88 為例，就可以用 smb://192.168.1.228/public 
 
 ```
+
+***
+### 問題排除
+
+> Windows 10 無法登入 SAMBA
+```
+windows 10要看到samba
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters
+在 Parameters 上按右鍵 → 新增 → DWORD (32-bit) 值(D) → AllowInsecureGuestAuth → 點兩下 AllowInsecureGuestAuth 數值資料填入 1 → 確定
+
+重啟即完成。
+
+```
