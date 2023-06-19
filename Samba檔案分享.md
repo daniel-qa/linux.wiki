@@ -1,3 +1,22 @@
+### 安裝 
+
+* 安裝
+```
+#apt-get install samba
+```
+* 新增Smbuser 使用者
+```
+# adduser smbuser --shell /bin/false
+```
+
+帳號用途為分享磁碟，所以應該不需有登入 Shell 和操作 Shell 需求。
+
+* 將Smbuser 帳號新增到Samba
+```
+# smbpasswd -a smbuser
+```
+
+
 ### Samba檔案分享
 (事實上就是 CIFS )
 
