@@ -45,6 +45,7 @@ service smbd restart
 ```
 
 * 檢查
+
 ```
  # netstat -tnl
  Active Internet connections (only servers)
