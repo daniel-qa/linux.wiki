@@ -1,1 +1,46 @@
-Samba檔案分享
+### Samba檔案分享
+(事實上就是 CIFS )
+
+* smba 掛載
+```
+sudo mount -t cifs //<vpsa_ip_address>/<export_share> /mnt/<local_share>
+
+mount -t cifs -o username=alex,passowrd=xxxx 裝置網址 /mnt 
+smbmount -o username="smbuser",password="smbuser" //192.168.0.233/share /mnt/smb
+```
+
+* 範例 
+
+/etc/samba/smb.conf
+```
+[sokrates]                       
+comment = Just share Sokrates directory #一些簡易說明
+path = /sokrates_cn           #實際放行的目錄
+public = no                        #要不要開放訪客進入 (當然不要)
+browseable = yes             #要不要能夠被瀏覽到名稱(不是查看內容)
+writable = yes                   #能否寫入 (smb 控制的)
+create mode = 0777           #建立檔案的預設權限
+directory mode = 0777        #建立目錄的預設權限
+write list = smbuser             #哪個帳號或群組的用戶可以寫入
+valid users = smbuser        #不是寫入權限，而是能用此資源的人(是否唯讀要看設定)
+```
+
+去掉註解
+```
+[sokrates]                       
+comment = Just share Sokrates directory 
+path = /sokrates_cn          
+public = no                  
+browseable = yes             
+writable = yes               
+create mode = 0777           
+directory mode = 0777        
+write list = smbuser         
+valid users = smbuser      
+```
+
+* 重啟Samba
+```
+service smbd restart
+```
+
