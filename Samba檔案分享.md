@@ -101,7 +101,9 @@ service smbd restart
 windows 10要看到samba
 
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters
-在 Parameters 上按右鍵 → 新增 → DWORD (32-bit) 值(D) → AllowInsecureGuestAuth → 點兩下 AllowInsecureGuestAuth 數值資料填入 1 → 確定
+在 Parameters 上按右鍵 → 新增 → DWORD (32-bit) 值(D) → AllowInsecureGuestAuth 
+
+→ 點兩下 AllowInsecureGuestAuth 數值資料填入 1 → 確定
 
 重啟即完成。
 
