@@ -44,3 +44,11 @@ valid users = smbuser
 service smbd restart
 ```
 
+* 檢查
+```
+ # netstat -tnl
+ Active Internet connections (only servers)
+ Proto Recv-Q Send-Q Local Address               Foreign Address             State
+ tcp        0      0 0.0.0.0:139                 0.0.0.0:*                   LISTEN
+ tcp        0      0 0.0.0.0:445                 0.0.0.0:*                   LISTEN
+```
