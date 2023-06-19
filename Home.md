@@ -17,6 +17,8 @@
 
 > [NFS 檔案共享](https://github.com/daniel-qa/linux/wiki/NFS-%E6%AA%94%E6%A1%88%E5%85%B1%E4%BA%AB)
 
+> [SMB 檔案共享]()
+
 ## [進階檔案系管理](https://github.com/daniel-qa/linux/wiki/%E9%80%B2%E9%9A%8E%E6%AA%94%E6%A1%88%E7%B3%BB%E7%AE%A1%E7%90%86) [#](https://linux.vbird.org/linux_basic_train/centos8/unit14.php)
 
 > RAID
