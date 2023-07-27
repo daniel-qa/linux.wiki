@@ -1,19 +1,44 @@
-### 產生 SSH Key
+## 產生 SSH Key
 
-以下是在Linux系统上生成SSH密钥对的步骤：
-
-生成SSH密钥对：
-
-使用ssh-keygen命令来生成密钥对。默认情况下，该命令将在用户主目录的.ssh文件夹中生成密钥对。
+### 首先輸入指令來產生 key
 ```
-ssh-keygen -t rsa -b 4096
+ssh-keygen
 ```
+接著會詢問產生的ssh key要存放的位置
+
+這時選擇要放的位置 預設為 /home/username/.ssh/id_rsa
+
+如果不同伺服器會使用不同的key 則改變key的位置 (例如： /home/username/.ssh/id_rsa_ubuntu)
+```
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/username/.ssh/id_rsa):
+```
+接著會詢問要不要設定 passphrase，空白表示不設定
+
+如果有設定passphrase，則每次用此key登入都需要輸入這個密碼 (安全性較高，可依個人需求設定)
+```
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+```
+接下來就會產生key到指定位置了
+
+會有兩個key 一個有副檔名 .pub 為公鑰，而沒有副檔名的為私鑰
+
+注意私鑰要保存好 絕對不能被竊取
+
+### 公鑰設定放到伺服器上
+
+* 方法一、透過 ssh-copy-id
+```
+ssh-copy-id -i your_key_path username@server_host
+```
+* 方法二、直接將公鑰資料複製到 server 的 ~/.ssh/authorized_keys 中
+
+用附加新增的方式
 
 
 
-
-
-### 錯誤處理
+## 錯誤處理
 
 當在使用SSH連線到別台主機時，有時會出現以下錯誤。若是有此錯誤的話。可參考以下解決方式。
 錯誤訊息
