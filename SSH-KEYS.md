@@ -44,6 +44,24 @@ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 
 ## 錯誤處理
 
+### 仍要輸入帳密
+
+
+确保以下设置处于打开状态：
+
+* /etc/ssh/sshd_config
+```
+PubkeyAuthentication yes
+PasswordAuthentication yes (请确保该设置为“no”)
+ChallengeResponseAuthentication no
+```
+如果您修改了sshd_config文件，请重启SSH服务以使更改生效：
+```
+sudo service ssh restart
+```
+
+
+
 當在使用SSH連線到別台主機時，有時會出現以下錯誤。若是有此錯誤的話。可參考以下解決方式。
 錯誤訊息
 ```
