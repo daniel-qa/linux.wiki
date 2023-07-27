@@ -55,6 +55,9 @@ PubkeyAuthentication yes
 PasswordAuthentication yes
 ChallengeResponseAuthentication no
 ```
+
+PasswordAuthentication no  會無法使用密碼登入
+
 如果您修改了sshd_config文件，请重启SSH服务以使更改生效：
 ```
 sudo service ssh restart
