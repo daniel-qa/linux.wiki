@@ -34,8 +34,10 @@ ssh-copy-id -i your_key_path username@server_host
 ```
 * 方法二、直接將公鑰資料複製到 server 的 ~/.ssh/authorized_keys 中
 
-用附加新增的方式
-
+使用指令將本機公鑰附加至本機 Authorized_keys。
+```
+cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+```
 
 
 ## 錯誤處理
