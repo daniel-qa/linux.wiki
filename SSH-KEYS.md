@@ -52,7 +52,7 @@ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 * /etc/ssh/sshd_config
 ```
 PubkeyAuthentication yes
-PasswordAuthentication yes (请确保该设置为“no”)
+PasswordAuthentication yes
 ChallengeResponseAuthentication no
 ```
 如果您修改了sshd_config文件，请重启SSH服务以使更改生效：
