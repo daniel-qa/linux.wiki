@@ -81,9 +81,10 @@ sudo service ssh restart
 
 要解决此问题，您可以采取以下步骤：
 
-检查家目录权限： 确保 /home/ies 目录的所有权属于 ies 用户，并且权限设置正确。家目录的权限应为 755（即 rwxr-xr-x），而不是开放给其他用户写入权限。运行以下命令来设置权限：
+检查家目录权限： 确保 /home/ies 目录的所有权属于 ies 用户，并且权限设置正确。
+家目录的权限应为 755（即 rwxr-xr-x），而不是开放给其他用户写入权限。
+运行以下命令来设置权限：
 
-Copy code
 sudo chown ies:ies /home/ies
 sudo chmod 755 /home/ies
 ```
