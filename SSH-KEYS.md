@@ -49,7 +49,9 @@ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 ```
 /var/log/auth.log
 ```
-SyslogFacility AUTHPRIV 选项用于将 OpenSSH 的认证相关日志消息记录到 AUTHPRIV syslog 设施中。在大多数 Linux 系统上，默认情况下，AUTHPRIV 设施的日志文件为 /var/log/secure 或 /var/log/auth.log，
+SyslogFacility AUTHPRIV 选项用于将 OpenSSH 的认证相关日志消息记录到 AUTHPRIV syslog 设施中。
+
+在大多数 Linux 系统上，默认情况下，AUTHPRIV 设施的日志文件为 /var/log/secure 或 /var/log/auth.log，
 
 
 ### 仍要輸入帳密
