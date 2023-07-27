@@ -74,6 +74,19 @@ sudo service ssh restart
 ```
 
 
+* Authentication refused: bad ownership or modes for directory /home/ies
+
+```
+这个问题通常是由于目录 /home/ies 的权限设置不正确所导致的。SSH 对于用户的家目录（/home/username）有严格的要求，以确保用户的私钥和授权文件得到适当的保护。
+
+要解决此问题，您可以采取以下步骤：
+
+检查家目录权限： 确保 /home/ies 目录的所有权属于 ies 用户，并且权限设置正确。家目录的权限应为 755（即 rwxr-xr-x），而不是开放给其他用户写入权限。运行以下命令来设置权限：
+
+Copy code
+sudo chown ies:ies /home/ies
+sudo chmod 755 /home/ies
+```
 
 ### 當在使用SSH連線到別台主機時，有時會出現以下錯誤。若是有此錯誤的話。可參考以下解決方式。
 錯誤訊息
