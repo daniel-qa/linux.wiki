@@ -1,3 +1,35 @@
+
+### Ubuntu 22.04 設定靜態IP
+
+* /etc/netplan/00-installer-config.yaml
+```
+# This is the network config written by 'subiquity'
+network:
+  version: 2
+  ethernets:
+    enp0s31f6:
+      dhcp4: false
+      addresses: [192.168.1.217/24]
+      routes:
+      - to: default
+        via: 192.168.1.254
+      nameservers:
+        addresses: [1.1.1.1,8.8.8.8]
+
+
+#network:
+#  ethernets:
+#    enp0s31f6:
+#      dhcp4: true
+#  version: 2
+```
+
+
+
+
+
+***
+
 https://blog.51cto.com/u_64214/6108621
 
 **先查看下网卡信息**
