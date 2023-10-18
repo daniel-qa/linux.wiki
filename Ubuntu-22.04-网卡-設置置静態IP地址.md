@@ -39,6 +39,7 @@ P.S 會抓取/etc/netplan/目錄下所有 .yml 的檔案進行網路設定
 WARNING:root:Cannot call Open vSwitch: ovsdb-server.service is not running.
 ```
 
+==> **chmod 600 /etc/netplan/your_config_file.yaml** 應該可以解決你的問題。對警告中列出的每個 netplan 檔案執行此操作。
 
 
 ***
