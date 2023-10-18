@@ -35,7 +35,9 @@ P.S 會抓取/etc/netplan/目錄下所有 .yml 的檔案進行網路設定
 
 * 重啟後異常
 ```
-** (generate:1456): WARNING **: 02:08:41.118: Permissions for /etc/netplan/00-installer-config.yaml are too open. Netplan configuration should NOT be accessible by others.
+** (generate:1456): WARNING **: 02:08:41.118: Permissions for /etc/netplan/00-installer-config.yaml are too open. 
+Netplan configuration should NOT be accessible by others.
+
 WARNING:root:Cannot call Open vSwitch: ovsdb-server.service is not running.
 ```
 
