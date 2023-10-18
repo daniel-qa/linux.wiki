@@ -25,7 +25,7 @@ network:
 ```
 
 
-
+P.S 會抓取/etc/netplan/目錄下所有 .yml 的檔案進行網路設定
 
 
 ***
