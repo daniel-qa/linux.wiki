@@ -172,13 +172,16 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameter
 
 * 如果出現 Failed to add entry for user test. 表示 Linux 系統並沒有該帳戶，建議你檢視一下 Linux 帳戶 是否建立錯誤。
 改變 Samba 帳戶密碼
+
 採用刪除 Samba 帳號再新增:
+```
 smbpasswd -x $SambaUser
 smbpasswd -a $SambaUser
-
+```
 配置好 smb.conf 後，增加(刪除) Samba 帳號，怎麼 Windows 不能(還能)登入？
 重啟服務即可，Samba 有時不會即時更新組態:
+```
 sudo service smbd restart
-
+```
 列出 Samba 帳戶:
 sudo pdbedit -L -v
