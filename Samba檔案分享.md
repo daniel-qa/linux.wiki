@@ -94,6 +94,14 @@ service smbd restart
 ```
 
 ***
+* 將 linux 帳號新增至 Samba 使用者
+```
+
+
+```
+
+
+***
 ### 問題排除
 
 > Windows 10 無法登入 SAMBA
@@ -108,4 +116,3 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameter
 重啟即完成。
 ```
 
-* 將 linux 帳號新增至 Samba 使用者
