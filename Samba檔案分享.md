@@ -117,6 +117,18 @@ security = user 選項指示Samba使用者驗證使用者名稱和密碼。
    valid users = myuser
 ```
 
+myshare是共享的名稱。
+
+comment是對共享的描述。
+
+path是共享資源的路徑。
+
+browseable 指示共享是否在瀏覽器中可見。
+
+read only 指示是否僅為只讀權限。
+
+valid users 指定可以訪問這個共享的Samba使用者。
+
 
 
 ***
