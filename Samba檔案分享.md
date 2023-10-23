@@ -184,4 +184,6 @@ smbpasswd -a $SambaUser
 sudo service smbd restart
 ```
 列出 Samba 帳戶:
+```
 sudo pdbedit -L -v
+```
