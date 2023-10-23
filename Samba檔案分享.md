@@ -95,10 +95,14 @@ service smbd restart
 
 ***
 * 將 linux 帳號新增至 Samba 使用者
-```
 
-
+在smb.conf文件中，定義Samba使用者。在[global]區塊下方添加以下內容：
 ```
+[global]
+   ...
+   security = user
+   ...
+```   
 
 
 ***
