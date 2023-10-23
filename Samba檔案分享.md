@@ -104,6 +104,20 @@ service smbd restart
    ...
 ```   
 
+security = user 選項指示Samba使用者驗證使用者名稱和密碼。
+
+1. 在smb.conf文件的底部，添加一個新的區塊，定義您要將Linux帳號映射到Samba使用者的共享。例如：
+
+```
+[myshare]
+   comment = My Shared Folder
+   path = /path/to/shared/folder
+   browseable = yes
+   read only = no
+   valid users = myuser
+```
+
+
 
 ***
 ### 問題排除
