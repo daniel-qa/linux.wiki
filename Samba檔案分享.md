@@ -130,6 +130,24 @@ read only 指示是否僅為只讀權限。
 valid users 指定可以訪問這個共享的Samba使用者。
 
 
+儲存並退出編輯器。
+
+現在，重新啟動Samba服務，以應用您的配置更改：
+
+```
+sudo service smbd restart
+```
+
+為Samba中的使用者設置密碼，使用以下命令：
+```
+sudo smbpasswd -a myuser
+```
+
+輸入兩次密碼以確認。
+
+這樣，您已經將Linux帳號新增至Samba使用者，並且可以使用Samba共享來訪問指定的資源。請記住，為了提高安全性，請確保僅授予需要訪問權限的使用者訪問權限，並確保您的Samba配置是安全的。
+
+
 
 ***
 ### 問題排除
