@@ -10,6 +10,8 @@ top -u root
 
 首先來說說最重要的 CPU，在 htop 最上方會列出各 CPU 的使用率，值得注意的是這邊**顯示的是 CPU 的邏輯核心數**，譬如說你的電腦有**四核心八執行緒**，意思是同時可以**執行八個 thread**，那這邊就會**顯示八個 CPU 哦**～
 
+![](https://github.com/daniel-qa/linux/blob/master/PIC/htop-cpu.png?raw=true)
+
 另外不知道有沒有人發現這個使用率的 bar 包含了紅色跟綠色，有時甚至還會有藍色，那其實是有意義的哦：
 
 * **紅色**: 代表的是 kernel thread 佔用的 CPU，像是系統需要自動做 process scheduling、memory management 等等，是整個系統中最重要、優先權也最高的任務
@@ -22,6 +24,8 @@ top -u root
 ## Memory & Swap
 
 緊接在 CPU 下面的是 memory 跟 swap 的使用量，memory 這邊應該大家都看得懂，值得一提的是他的顏色也是有意義的：
+
+![](https://github.com/daniel-qa/linux/blob/master/PIC/htop-Mem&Swp.png?raw=true)
 
 **綠色:** 指的是被 process 佔用的記憶體，譬如說你開的瀏覽器、VSCode、終端機等等程式，還有正在執行的 htop 都算是這一類
 
