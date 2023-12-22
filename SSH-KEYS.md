@@ -141,7 +141,7 @@ PuTTYgen 将询问是否要保存该密钥的副本以及选择的格式。选�
 
 ***
 
-### mpuTTY 設定 ssh key
+### MTPuTTY 設定 ssh key
 
 1 . 要先新增一個 session
 
