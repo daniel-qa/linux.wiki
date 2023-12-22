@@ -1,5 +1,8 @@
 ## 產生 SSH Key
 
+> windwos 也是相同的產 ssh key方式
+
+
 https://dotblogs.com.tw/Echo/2017/06/28/Linux_AuthorizedKeys_Setting
 
 ### 首先輸入指令來產生 key
