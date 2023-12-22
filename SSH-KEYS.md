@@ -141,8 +141,14 @@ PuTTYgen 将询问是否要保存该密钥的副本以及选择的格式。选�
 
 ***
 
-* mpuTTY 設定 ssh key
+### mpuTTY 設定 ssh key
 
+1 . 要先新增一個 session
+
+2 . 在 Connection 中設定 SSH->AUTH->Private key file for authentication”（用於驗證的私鑰文件）。
+
+   選擇你的私鑰
+    
 ![](https://github.com/daniel-qa/linux/blob/master/PIC/PuTTY%20seeeion.png?raw=true)
 
 ![](https://github.com/daniel-qa/linux/blob/master/PIC/PuTTY%20seeeion2.png?raw=true)
