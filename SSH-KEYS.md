@@ -117,3 +117,24 @@ Host key verification failed.
 [root@localhost ~]# ssh-keygen -R 192.168.2.151
 ```
 #將此有問題的移除，下次登入就可正常。
+
+
+***
+
+看起来你可能在 MTPuTTY 中使用了一个不兼容的密钥格式。MTPuTTY 通常需要 PuTTY 格式的密钥（.ppk 格式），而不是 OpenSSH 格式的密钥（.id_rsa 格式）。
+
+要在 MTPuTTY 中使用 SSH 密钥，你需要将 OpenSSH 格式的密钥转换为 PuTTY 格式（.ppk）。
+
+这可以通过 PuTTYgen 工具来完成，PuTTYgen 可以导入 OpenSSH 格式的密钥并将其转换为 PuTTY 格式。
+
+以下是一般步骤：
+
+打开 PuTTYgen：
+
+打开 PuTTYgen 工具。 导入现有的 OpenSSH 密钥：
+
+在 PuTTYgen 中，选择 "Load" 按钮。 浏览并选择你的 OpenSSH 格式的私钥文件（.id_rsa）。 转换密钥格式：
+
+PuTTYgen 将询问是否要保存该密钥的副本以及选择的格式。选择 "Save private key" 选项。 选择保存的位置和文件名，并确保文件格式是 PuTTY 私钥文件（.ppk）。 在 MTPuTTY 中使用转换后的密钥：
+
+打开 MTPuTTY，并在会话设置中选择已经转换为 PuTTY 格式的密钥文件（.ppk）。 保存这个新的会话配置，并尝试连接，MTPuTTY 应该能够使用 PuTTY 格式的密钥来进行 SSH 登录。
