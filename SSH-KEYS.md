@@ -138,3 +138,13 @@ Host key verification failed.
 PuTTYgen 将询问是否要保存该密钥的副本以及选择的格式。选择 "Save private key" 选项。 选择保存的位置和文件名，并确保文件格式是 PuTTY 私钥文件（.ppk）。 在 MTPuTTY 中使用转换后的密钥：
 
 打开 MTPuTTY，并在会话设置中选择已经转换为 PuTTY 格式的密钥文件（.ppk）。 保存这个新的会话配置，并尝试连接，MTPuTTY 应该能够使用 PuTTY 格式的密钥来进行 SSH 登录。
+
+***
+
+* mpuTTY 設定 ssh key
+
+![](https://github.com/daniel-qa/linux/blob/master/PIC/PuTTY%20seeeion.png?raw=true)
+
+![](https://github.com/daniel-qa/linux/blob/master/PIC/PuTTY%20seeeion2.png?raw=true)
+
+![](https://github.com/daniel-qa/linux/blob/master/PIC/PuTTY%20seeeion3.png?raw=true)
