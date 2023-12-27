@@ -1,5 +1,11 @@
 * apt install nmap
 
+* scan 本機
+
+```
+nmap 你的IP地址
+```
+
 * 查詢 domain ip 
 
 ```
