@@ -1,3 +1,12 @@
+* 掃指定 Port
+
+```
+nmap -p 9443 localhost
+```
+
+
+***
+
 * apt install nmap
 
 * scan 本機
