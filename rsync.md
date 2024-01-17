@@ -11,7 +11,7 @@ no-pty,command="rsync -avh  /path/on/server/" ssh-rsa AAAAB3NzaC1yc...
 
 
 
-* bwlimit 
+* 傳輸頻寬限制 bwlimit 
 [#](https://download.samba.org/pub/rsync/rsync.1)
 
 預設為 KB/s  
