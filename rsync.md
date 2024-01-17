@@ -1,3 +1,15 @@
+### ssh key 連線，並設定唯讀權限
+
+```
+nano ~/.ssh/authorized_keys
+
+# 在公鑰的開頭增加限制的選項。將 command 設置為 rsync，並在前面加上 no-pty，這樣使用者將無法開啟交互式 shell。
+
+no-pty,command="rsync --server -avh  /path/on/server/" ssh-rsa AAAAB3NzaC1yc...
+
+```
+
+
 
 * bwlimit 
 [#](https://download.samba.org/pub/rsync/rsync.1)
