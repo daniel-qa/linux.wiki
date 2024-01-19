@@ -3,6 +3,13 @@
 > nano ~/.ssh/authorized_keys
 
 ```
+# 禁止 ssh 登入 , no-pty
+
+no-pty ssh-rsa AAAAB3NzaC1yc...
+```
+
+
+```
 # 如果僅需要唯讀操作，那麼 command="rsync --read-only" 就足夠。
 
 command="rsync --read-only" ssh-rsa AAAAB3NzaC1yc...
