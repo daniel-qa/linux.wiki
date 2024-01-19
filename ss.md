@@ -26,9 +26,22 @@ ss -tulwn
 ```
 lsof -i :80
 ```
+
+> 被 sshd 佔用 80 port
+
 ```
 COMMAND   PID USER   FD   TYPE     DEVICE SIZE/OFF NODE NAME
 sshd    10875 root    3u  IPv4 3403845011      0t0  TCP *:http (LISTEN)
 sshd    10875 root    4u  IPv6 3403845013      0t0  TCP *:http (LISTEN)
 ```
+
+> 使 docker 佔用 80 port
+
+```
+COMMAND     PID USER   FD   TYPE    DEVICE SIZE/OFF NODE NAME
+AliYunDun 23305 root   11u  IPv4 221170870      0t0  TCP HaBook-CN-IES3:39326->100.100.30.25:http (ESTABLISHED)
+docker-pr 23592 root    4u  IPv4 236295721      0t0  TCP *:http (LISTEN)
+docker-pr 23599 root    4u  IPv6 236295725      0t0  TCP *:http (LISTEN)
+```
+
 
