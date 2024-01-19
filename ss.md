@@ -26,3 +26,9 @@ ss -tulwn
 ```
 lsof -i :80
 ```
+```
+COMMAND   PID USER   FD   TYPE     DEVICE SIZE/OFF NODE NAME
+sshd    10875 root    3u  IPv4 3403845011      0t0  TCP *:http (LISTEN)
+sshd    10875 root    4u  IPv6 3403845013      0t0  TCP *:http (LISTEN)
+```
+
