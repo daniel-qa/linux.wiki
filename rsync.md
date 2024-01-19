@@ -24,7 +24,6 @@ no-pty,command="rsync -avh  /path/on/server/" ssh-rsa AAAAB3NzaC1yc...
 這兩個選項通常是在伺服器的 rsyncd.conf 文件中配置的，以指定伺服器的基本設置，共享的模塊，以及其他相關設置。
 
 所以額外的 --server --daemon 設定不是必需的。
-
 ```
 
 
