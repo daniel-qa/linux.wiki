@@ -347,3 +347,5 @@ Port 80
 ```
 sudo service ssh restart
 ```
+
+p.s 監聽的 port，必須沒有使用，比如不能被 apache 使用 80 port
