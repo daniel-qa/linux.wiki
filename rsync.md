@@ -44,7 +44,9 @@ no-pty,command="rsync -avh  /path/on/server/" ssh-rsa AAAAB3NzaC1yc...
 
 -a（--archive）：
 
- 這個選項表示以備份模式執行 rsync，保持文件的屬性（包括所有權、權限、時間戳等）並遞歸地同步子目錄。簡而言之，-a 等同於 -rlptgoD。
+ 這個選項表示以備份模式執行 rsync，保持文件的屬性（包括所有權、權限、時間戳等）並遞歸地同步子目錄。
+
+ 簡而言之，-a 等同於 -rlptgoD。
 
 -v（--verbose）：
 
