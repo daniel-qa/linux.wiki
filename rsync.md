@@ -13,6 +13,9 @@ no-pty,command="rsync -avh  /path/on/server/" ssh-rsa AAAAB3NzaC1yc...
 * 設定說明
 
 ```
+
+# --server --daemon 
+
 在一個典型的 rsync 伺服器設置中，rsync --server --daemon 不需要在 command 中顯式指定。
 
 當 rsync 伺服器啟動時，它就是以 --server --daemon 的形式運行的。
