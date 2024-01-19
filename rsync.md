@@ -334,12 +334,13 @@ rsync -avzh pi@192.168.1.12:/mypath/myfile.gz /mybackup/
 
 * rsync 設定 80 Port
 
-```
 修改远程服务器上 SSH 服务器的配置文件，通常是 /etc/ssh/sshd_config。找到并确保以下设置：
+
 ```
 Port 22
 Port 80
 ```
+
 这将设置 SSH 服务器监听在端口 80 上。
 
 重新启动 SSH 服务以使更改生效
