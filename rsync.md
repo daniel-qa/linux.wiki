@@ -37,6 +37,24 @@ no-pty,command="rsync -avh  /path/on/server/" ssh-rsa AAAAB3NzaC1yc...
 所以額外的 --server --daemon 設定不是必需的。
 ```
 
+```
+## -avh
+
+-avh 是 rsync 命令中的一組選項
+
+-a（--archive）：
+
+ 這個選項表示以備份模式執行 rsync，保持文件的屬性（包括所有權、權限、時間戳等）並遞歸地同步子目錄。簡而言之，-a 等同於 -rlptgoD。
+
+-v（--verbose）：
+
+ 啟用詳細模式，rsync 將輸出更多信息，包括複製的文件和目錄。
+
+-h（--human-readable）：
+
+  以人類可讀的方式顯示文件大小。當使用 -h 選項時，文件大小將以 K、M、G 等單位來顯示，使輸出更易讀。
+```
+
 
 * 傳輸頻寬限制 bwlimit 
 [#](https://download.samba.org/pub/rsync/rsync.1)
