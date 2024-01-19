@@ -38,7 +38,7 @@ no-pty,command="rsync -avh  /path/on/server/" ssh-rsa AAAAB3NzaC1yc...
 ```
 
 ```
-## -avh
+# -avh
 
 -avh 是 rsync 命令中的一組選項
 
