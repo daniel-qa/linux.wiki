@@ -7,7 +7,7 @@
 * [Advanced Bash-Scripting Guide](https://tldp.org/LDP/abs/html/index.html)
 
 
-## [網路](https://github.com/daniel-qa/linux/wiki/%E7%B6%B2%E8%B7%AF) [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php)
+## [網路](https://github.com/daniel-qa/linux/wiki/%E7%B6%B2%E8%B7%AF) [#](https://linux.vbird.org/linux_server/centos6/0140networkcommand.php) [#](https://www.cloudflare.com/zh-tw/learning/)
 
 ## [應用程式&工具](https://github.com/daniel-qa/linux/wiki/%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F&%E5%B7%A5%E5%85%B7)
 
