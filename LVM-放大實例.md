@@ -48,7 +48,9 @@ root@rd:/#  lvscan
   ACTIVE            '/dev/ubuntu-vg/ubuntu-lv' [100.00 GiB] inherit
 
 ```
-如上所示，讀者可以發現剩餘 212482 個 PE，而目前 ubuntu-lv 擁有 100.00 GiB] 的容量。因此，我們可以使用：
+如上所示，讀者可以發現剩餘 212482 個 PE，而目前 ubuntu-lv 擁有 100.00 GiB] 的容量。
+
+因此，我們可以使用：
 
 不考慮原本的，額外加上 212482  個 PE 在 ubuntu-lv 上面，或；
 
