@@ -17,7 +17,7 @@ net use z: \\192.168.0.236\tmp /user:rd
 
 接著我們會再進一步把資料夾掛載成本機磁碟的樣子。首先「本機」(也就是我的電腦)按右鍵，選擇「連線網路磁碟機」，選擇你要掛載的磁碟機代號，資料夾則打 Linux 主機 IP + 資料夾名稱。
 
-![](https://img.noob.tw//2016/03/new-2.png)
+![](https://github.com/daniel-qa/linux/blob/master/PIC/%E9%80%A3%E7%B7%9A%E7%B6%B2%E8%B7%AF%E7%A3%81%E7%A2%9F.png?raw=true)
 
 ***
 
