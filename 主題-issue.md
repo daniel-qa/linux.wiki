@@ -35,6 +35,7 @@ df -i
 ```
 
 輸出將與以下內容類似：
+
 ```
 Filesystem Inodes   Used   Free Use% Mounted on
 /dev/nvme2n1 655360    1695  653665    1% /data/mysql
@@ -54,7 +55,7 @@ df -k
 
 ```
 Size Used Avail Use% Mounted on·
-       50G 49G 95M 100% /data/mysql
+50G 49G 95M 100% /data/mysql
 ```
 
 如果「使用%」大於70%，您需要採取行動來釋放/新增一些空間。
