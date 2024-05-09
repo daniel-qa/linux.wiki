@@ -1,1 +1,1 @@
-* [主題 issue]()
+* [主題 issue](主題 issue)
