@@ -1,6 +1,6 @@
 # 主題 issue
 
-* 清理空間
+## 清理空間
 
 ```
 sudo apt clean
