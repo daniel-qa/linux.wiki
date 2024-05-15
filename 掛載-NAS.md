@@ -23,6 +23,7 @@ sudo exportfs -ra
 ```
 sudo systemctl start nfs-server
 sudo systemctl enable nfs-server
+sudo systemctl status nfs-server
 ```
 
 * [查看 mount 使用說明](https://github.com/daniel-qa/linux/wiki/%E6%9F%A5%E7%9C%8B-mount-%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E)
