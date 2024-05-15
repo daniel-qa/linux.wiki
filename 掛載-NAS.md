@@ -1,3 +1,9 @@
+* 要先啟動 nfs server , 才能提供掛載功能
+
+```
+apt-get install nfs-kernel-server
+```
+
 * [查看 mount 使用說明](https://github.com/daniel-qa/linux/wiki/%E6%9F%A5%E7%9C%8B-mount-%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E)
 
 * 直接打 **mount** ，會列出系統上詳細的 mount 資訊
