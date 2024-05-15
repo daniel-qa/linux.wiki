@@ -21,6 +21,7 @@ sudo exportfs -ra
 
 * 启动并启用NFS服务：
 ```
+sudo systemctl stop nfs-server
 sudo systemctl start nfs-server
 sudo systemctl enable nfs-server
 sudo systemctl status nfs-server
