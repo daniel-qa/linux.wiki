@@ -11,6 +11,11 @@ sudo nano /etc/exports
 /tmp 192.168.1.0/24(rw,sync,no_subtree_check)
 ```
 
+* 重新加载导出配置：
+
+```
+sudo exportfs -ra
+```
 
 * [查看 mount 使用說明](https://github.com/daniel-qa/linux/wiki/%E6%9F%A5%E7%9C%8B-mount-%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E)
 
