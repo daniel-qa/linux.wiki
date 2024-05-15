@@ -1,4 +1,4 @@
-* 要先啟動 nfs server , 才能提供掛載功能
+* 要先啟動 nfs server , 才能提供掛載功能，提供 Client 掛載
 
 ```
 apt-get install nfs-kernel-server
