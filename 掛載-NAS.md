@@ -9,6 +9,8 @@ apt-get install nfs-kernel-server
 sudo nano /etc/exports
 ```
 /tmp 192.168.1.0/24(rw,sync,no_subtree_check)
+
+/tmp 192.168.1.217(rw,sync,no_subtree_check)
 ```
 
 * 重新加载导出配置：
