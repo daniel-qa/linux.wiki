@@ -1,6 +1,6 @@
 # log 管理
 
-Linux 系統默認安裝 logrotate 工具，它默認的配置文件在：
+**Linux 系統默認安裝 logrotate 工具**，它默認的配置文件在：
 ```
 /etc/logrotate.conf
 /etc/logrotate.d/
