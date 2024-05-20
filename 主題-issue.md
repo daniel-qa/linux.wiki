@@ -30,7 +30,7 @@ du -ah . | sort -rh | head -10
 ```
 
 
-## log 管理
+## log 管理 [#](https://www.readfog.com/a/1643152274133979136)
 
 Linux 系統默認安裝 logrotate 工具，它默認的配置文件在：
 ```
@@ -39,6 +39,12 @@ Linux 系統默認安裝 logrotate 工具，它默認的配置文件在：
 ```
 
 **logrotate.conf 才主要的配置文件，logrotate.d 是一個目錄，該目錄裏的所有文件都會被主動的讀入 / etc/logrotate.conf 中執行**。
+
+Logrotate 是基於 **CRON** 來運行的，其腳本是 **/etc/cron.daily/logrotate**，**日誌輪轉是系統自動完成的**。
+
+實際運行時，Logrotate 會調用配置文件 /etc/logrotate.conf。可以在 /etc/logrotate.d 目錄裏放置自定義好的配置文件，用來覆蓋 Logrotate 的缺省值。
+
+
 
 **示例：使用 logrotate 配置文件**
 
