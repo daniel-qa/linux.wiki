@@ -23,23 +23,29 @@ Logrotate 是基於 **CRON** 來運行的，其腳本是 **/etc/cron.daily/logro
 
 如果僅設定保留三個日誌（即輪轉 3 次）的話，那麼執行第三次時，則 messages.3 這個檔案就會被刪除，並由後面的較新的保存日誌所取代！**也就是會保存最新的幾個日誌**。
 
+* 日誌究竟輪換幾次，這個是根據配置文件中的 **dateext** 參數來判定的。
 
-**示例：使用 logrotate 配置文件**
+看下 logrotate.conf 配置：
 
-假设我们要配置 **/var/log/messages** 文件使用 logrotate，可以创建或编辑一个配置文件 **/etc/logrotate.d/messages**，内容如下：
 ```
-/var/log/messages {
-    daily
-    rotate 7
-    compress
-    delaycompress
-    missingok
-    notifempty
-    create 640 root adm
+# cat /etc/logrotate.conf
+# 底下的設定是 "logrotate 的默認值" ，如果別的文件設定了其他的值，
+# 就會以其它文件的設定爲主
+weekly          //默認每一週執行一次rotate輪轉工作
+rotate 4       //保留多少個日誌文件(輪轉幾次).默認保留四個.就是指定日誌文件刪除之前輪轉的次數，0 指沒有備份
+create         //自動創建新的日誌文件，新的日誌文件具有和原來的文件相同的權限；因爲日誌被改名,因此要創建一個新的來繼續存儲之前的日誌
+dateext       //這個參數很重要！就是切割後的日誌文件以當前日期爲格式結尾，如xxx.log-20131216這樣,如果註釋掉,切割出來是按數字遞增,即前面說的 xxx.log-1這種格式
+compress      //是否通過gzip壓縮轉儲以後的日誌文件，如xxx.log-20131216.gz ；如果不需要壓縮，註釋掉就行
+
+include /etc/logrotate.d
+# 將 /etc/logrotate.d/ 目錄中的所有文件都加載進來
+
+/var/log/wtmp {                 //僅針對 /var/log/wtmp 所設定的參數
+monthly                    //每月一次切割,取代默認的一週
+minsize 1M              //文件大小超過 1M 後纔會切割
+create 0664 root utmp            //指定新建的日誌文件權限以及所屬用戶和組
+rotate 1                    //只保留一個日誌.
 }
+# 這個 wtmp 可記錄用戶登錄系統及系統重啓的時間
+# 因爲有 minsize 的參數，因此不見得每個月一定會執行一次喔.要看文件大小。
 ```
-此配置将使 /var/log/messages 文件每天轮换一次，保留最近7天的日志文件，并压缩旧的日志文件。
-
-> 定期使用如 logrotate 之类的工具来自动管理日志文件是一个不错的选择。
-
-
