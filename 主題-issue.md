@@ -45,6 +45,16 @@ Logrotate 是基於 **CRON** 來運行的，其腳本是 **/etc/cron.daily/logro
 實際運行時，Logrotate 會調用配置文件 /etc/logrotate.conf。可以在 /etc/logrotate.d 目錄裏放置自定義好的配置文件，用來覆蓋 Logrotate 的缺省值。
 
 
+* 切割介紹
+
+比如以系統日誌 / var/log/message 做切割來簡單說明下：
+
+第一次執行完 rotate(輪轉) 之後，原本的 messages 會變成 messages.1，而且會製造一個空的 messages 給系統來儲存日誌；
+
+第二次執行之後，messages.1 會變成 messages.2，而 messages 會變成 messages.1，又造成一個空的 messages 來儲存日誌！
+
+如果僅設定保留三個日誌（即輪轉 3 次）的話，那麼執行第三次時，則 messages.3 這個檔案就會被刪除，並由後面的較新的保存日誌所取代！也就是會保存最新的幾個日誌。
+
 
 **示例：使用 logrotate 配置文件**
 
