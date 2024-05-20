@@ -36,8 +36,9 @@ logrotate 是一个用于管理日志文件的工具。它可以根据配置文�
 配置文件通常位于 **/etc/logrotate.conf 和 /etc/logrotate.d/** 目录下。你可以编辑这些文件来设定日志文件的保留策略和压缩选项。
 
 
-示例：使用 logrotate 配置文件
-假设我们要配置 /var/log/messages 文件使用 logrotate，可以创建或编辑一个配置文件 /etc/logrotate.d/messages，内容如下：
+**示例：使用 logrotate 配置文件**
+
+假设我们要配置 **/var/log/messages** 文件使用 logrotate，可以创建或编辑一个配置文件 **/etc/logrotate.d/messages**，内容如下：
 ```
 /var/log/messages {
     daily
