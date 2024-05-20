@@ -30,15 +30,7 @@ du -ah . | sort -rh | head -10
 ```
 
 
-## [log 管理](https://github.com/daniel-qa/linux/wiki/log-%E7%AE%A1%E7%90%86) [#](https://www.readfog.com/a/1643152274133979136)
-
-
-
-
-
-
-
-
+## [log 管理](https://github.com/daniel-qa/linux/wiki/log-%E7%AE%A1%E7%90%86) 
 
 ## MySQL 資料清理
 
