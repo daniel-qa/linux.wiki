@@ -25,6 +25,18 @@ sudo rm /var/log/*.log
 du -ah . | sort -rh | head -10
 ```
 
+
+* log 管理
+
+
+使用 logrotate：
+
+logrotate 是一个用于管理日志文件的工具。它可以根据配置文件自动轮换、压缩和删除旧的日志文件。
+
+配置文件通常位于 **/etc/logrotate.conf 和 /etc/logrotate.d/** 目录下。你可以编辑这些文件来设定日志文件的保留策略和压缩选项。
+
+
+
 ## MySQL 資料清理
 
 檢查並釋出inode
