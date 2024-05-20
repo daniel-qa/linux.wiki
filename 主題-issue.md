@@ -30,15 +30,15 @@ du -ah . | sort -rh | head -10
 ```
 
 
-* log 管理
+## log 管理
 
+Linux 系統默認安裝 logrotate 工具，它默認的配置文件在：
+```
+/etc/logrotate.conf
+/etc/logrotate.d/
+```
 
-使用 logrotate：
-
-logrotate 是一个用于管理日志文件的工具。它可以根据配置文件自动轮换、压缩和删除旧的日志文件。
-
-配置文件通常位于 **/etc/logrotate.conf 和 /etc/logrotate.d/** 目录下。你可以编辑这些文件来设定日志文件的保留策略和压缩选项。
-
+**logrotate.conf 才主要的配置文件，logrotate.d 是一個目錄，該目錄裏的所有文件都會被主動的讀入 / etc/logrotate.conf 中執行**。
 
 **示例：使用 logrotate 配置文件**
 
