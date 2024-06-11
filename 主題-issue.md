@@ -29,7 +29,7 @@ sudo rm -rf /var/log/*
 du -ah . | sort -rh | head -10
 ```
 
-* **清理旧的内核**：
+* **清理旧的内核**： [#](https://chrisjean.com/cleaning-out-old-linux-kernels-in-ubuntu/)
 
 如果你的系统更新了多个内核，旧的内核可能会占用大量空间。你可以使用 **uname -r** 命令来查看当前正在使用的内核版本，然后使用 **dpkg --list | grep linux-image** 命令列出已安装的内核版本，选择性地删除旧的内核版本。
 
