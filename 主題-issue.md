@@ -44,6 +44,8 @@ du -ah . | sort -rh | head -10
 * 清理 lampp 的 log
 ```
 /web/adas/lampp/logs
+
+sudo rm -rf /xampp/logs/*
 ```
 
 
