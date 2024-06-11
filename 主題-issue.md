@@ -33,6 +33,8 @@ du -ah . | sort -rh | head -10
 
 如果你的系统更新了多个内核，旧的内核可能会占用大量空间。你可以使用 **uname -r** 命令来查看当前正在使用的内核版本，然后使用 **dpkg --list | grep linux-image** 命令列出已安装的内核版本，选择性地删除旧的内核版本。
 
+重要提示：請勿刪除 linux-generic、linux-headers-generic、linux-image-generic、linux-restricted-modules-common 或 linux-restricted-modules-generic 軟體包。換句話說，**僅刪除軟體包名稱中包含核心版本號的軟體包**。
+
 
 ## [log 管理](https://github.com/daniel-qa/linux/wiki/log-%E7%AE%A1%E7%90%86) 
 
