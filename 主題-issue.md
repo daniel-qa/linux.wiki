@@ -35,6 +35,8 @@ du -ah . | sort -rh | head -10
 
 重要提示：**請勿刪除 linux-generic、linux-headers-generic、linux-image-generic、linux-restricted-modules-common 或 linux-restricted-modules-generic 軟體包**。換句話說，**僅刪除軟體包名稱中包含核心版本號的軟體包**。
 
+雖然刪除舊核心並不是絕對必要的，但它確實簡化了啟動選項，同時清除了一些舊檔案和軟體包。作為日常系統維護的一部分，**清理舊核心是個好主意，因為舊核心無法自行處理**。
+
 
 ## [log 管理](https://github.com/daniel-qa/linux/wiki/log-%E7%AE%A1%E7%90%86) 
 
