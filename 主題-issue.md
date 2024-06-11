@@ -12,6 +12,11 @@ sudo apt autoremove
 sudo rm -rf /tmp/*
 ```
 
+* to clean up an old crash dump
+```
+sudo rm -i /var/crash/*.crash  
+```
+
 * Ubuntu 中的系统日志文件通常位于 /var/log 目录下。你可以使用以下命令来清理这些日志文件：
 
 ```
