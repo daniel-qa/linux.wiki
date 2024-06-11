@@ -41,6 +41,11 @@ sudo rm -rf /var/log/*
 ```
 du -ah . | sort -rh | head -10
 ```
+* 清理 lampp 的 log
+```
+/web/adas/lampp/logs
+```
+
 
 * [**清理舊的内核**](https://github.com/daniel-qa/linux/wiki/%E6%B8%85%E7%90%86%E8%88%8A%E7%9A%84%E5%85%A7%E6%A0%B8)
 
