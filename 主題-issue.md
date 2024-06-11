@@ -37,6 +37,11 @@ du -ah . | sort -rh | head -10
 ```
 sudo apt-get remove linux-image-4.15.0-55-generic
 ```
+```
+# 更新 GRUB 配置：在移除内核后，运行以下命令更新 GRUB 配置，以确保系统引导时正确识别可用的内核版本：(非必要)
+
+sudo update-grub
+```
 
 重要提示：**請勿刪除 linux-generic、linux-headers-generic、linux-image-generic、linux-restricted-modules-common 或 linux-restricted-modules-generic 軟體包**。換句話說，**僅刪除軟體包名稱中包含核心版本號的軟體包**。
 
