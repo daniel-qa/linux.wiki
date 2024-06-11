@@ -6,6 +6,7 @@
 
 ```
 cd /root
+
 du -sh * |grep G 
 ```
 
