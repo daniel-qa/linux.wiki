@@ -48,6 +48,7 @@ du -ah . | sort -rh | head -10
 sudo rm -rf /xampp/logs/*
 ```
 
+* [**清理 laradocker 的空間**](https://github.com/daniel-qa/Laradock/wiki/%E4%B8%BB%E9%A1%8C#%E6%B8%85%E9%99%A4%E7%A9%BA%E9%96%93)
 
 * [**清理舊的内核**](https://github.com/daniel-qa/linux/wiki/%E6%B8%85%E7%90%86%E8%88%8A%E7%9A%84%E5%85%A7%E6%A0%B8)
 
