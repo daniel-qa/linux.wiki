@@ -1,6 +1,6 @@
 # 主題 issue
 
-## 清理空間
+## [清理空間](https://github.com/daniel-qa/linux/wiki/%E6%B8%85%E7%90%86%E7%A9%BA%E9%96%93)
 
 * 统计下根目录下大小上G的文件目录
 
