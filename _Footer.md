@@ -1,1 +1,1 @@
-* [主題 issue](https://github.com/daniel-qa/linux/wiki/%E4%B8%BB%E9%A1%8C-issue)
+## [主題 issue](https://github.com/daniel-qa/linux/wiki/%E4%B8%BB%E9%A1%8C-issue)
