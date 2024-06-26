@@ -1,5 +1,8 @@
+# 掛載 NAS
+
 * 要先啟動 nfs server , 才能提供掛載功能，提供 Client 掛載
 
+## 安裝 NFS Servewr 並設定
 
 ```
 apt-get install nfs-kernel-server
