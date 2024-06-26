@@ -32,6 +32,11 @@ sudo systemctl status nfs-server
 
 * nas 分享已完成， client 可以進行掛載
 
+
+***
+
+* [NFS伺服器端設定身份驗證機制](https://github.com/daniel-qa/linux/wiki/NFS%E4%BC%BA%E6%9C%8D%E5%99%A8%E7%AB%AF%E8%A8%AD%E5%AE%9A%E8%BA%AB%E4%BB%BD%E9%A9%97%E8%AD%89%E6%A9%9F%E5%88%B6)
+
 * [查看 mount 使用說明](https://github.com/daniel-qa/linux/wiki/%E6%9F%A5%E7%9C%8B-mount-%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E)
 
 * 直接打 **mount** ，會列出系統上詳細的 mount 資訊
