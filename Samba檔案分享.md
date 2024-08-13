@@ -79,6 +79,17 @@ directory mode = 0777
 write list = smbuser         
 valid users = smbuser      
 ```
+* 允許公開存取
+```
+[sokrates]                       
+comment = Just share Sokrates directory 
+path = /sokrates_cn          
+public = no                  
+browseable = yes             
+writable = yes               
+create mode = 0777           
+directory mode = 0777      
+```
 
 * 重啟Samba
 ```
