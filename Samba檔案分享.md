@@ -84,7 +84,7 @@ valid users = smbuser
 [sokrates]                       
 comment = Just share Sokrates directory 
 path = /sokrates_cn          
-public = no                  
+public = yes
 browseable = yes             
 writable = yes               
 create mode = 0777           
