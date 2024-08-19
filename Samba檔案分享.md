@@ -53,6 +53,9 @@ net use z: \\192.168.0.236\tmp /user:rd
 * 將Smbuser 帳號新增到Samba
 ```
 # smbpasswd -a smbuser
+ro
+
+smbpasswd -a rd
 ```
 
 ### Samba檔案分享
@@ -92,8 +95,8 @@ browseable = yes
 writable = yes               
 create mode = 0777           
 directory mode = 0777        
-write list = smbuser         
-valid users = smbuser      
+write list = smbuser
+valid users = smbuser
 ```
 * 允許公開存取
 ```
