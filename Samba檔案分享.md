@@ -1,3 +1,12 @@
+* nobody:nogroup 
+
+使用 chown -R nobody:nogroup web 命令可以将目录及其所有子文件和子目录的所有者和组更改为 nobody 和 nogroup。这个操作通常用于配置文件和目录的权限，以允许对它们的公共访问
+```
+chown -R nobody:nogroup  web
+```
+
+***
+
 * 用指令除錯
 
 1 . 在命令提示符下执行以下命令，以中断到 \192.168.0.236 的所有连接：
