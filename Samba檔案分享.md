@@ -107,6 +107,8 @@ create mode = 0777
 directory mode = 0777      
 ```
 
+没有 write list 或 valid users：这意味着没有额外的限制，任何人都可以访问此共享并进行读写操作。权限由操作系统的文件系统权限决定。
+
 * 重啟Samba
 ```
 service smbd restart
