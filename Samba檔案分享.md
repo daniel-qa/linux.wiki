@@ -53,9 +53,10 @@ net use z: \\192.168.0.236\tmp /user:rd
 * 將Smbuser 帳號新增到Samba
 ```
 # smbpasswd -a smbuser
-ro
 
-smbpasswd -a rd
+or
+
+smbpasswd -a rd          # 現有使用者
 ```
 
 ### Samba檔案分享
