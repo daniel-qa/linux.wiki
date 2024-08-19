@@ -2,7 +2,7 @@
 
 使用 chown -R nobody:nogroup web 命令可以将目录及其所有子文件和子目录的所有者和组更改为 nobody 和 nogroup。这个操作通常用于配置文件和目录的权限，以允许对它们的公共访问
 ```
-chown -R nobody:nogroup  web
+chown -R nobody:nogroup  /web
 ```
 
 ***
