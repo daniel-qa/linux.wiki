@@ -129,11 +129,11 @@ service smbd restart
 ```
 通常，SMB 会使用这两个端口来进行通信：
 
-* 端口 139：SMB over NetBIOS
+* **端口 139**：SMB over NetBIOS
 
-* 端口 445：SMB over TCP/IP（现代 Windows 系统使用这个端口）
+* **端口 445**：SMB over TCP/IP（现代 Windows 系统使用这个端口）
 
-如果这两个端口在监听状态，并且你的机器是 Windows 或运行类似 Samba 的 Linux 服务器，那么 SMB 服务已经启用。
+如果这两个端口在监听状态，那么 SMB 服务已经启用。
 
 ### Windows上访问Linux上的Samba共享
 
